@@ -133,14 +133,41 @@ def get_set(tla, dialect='sahidic', size=3):
     return ExampleCatalog().get_set(tla, dialect, size)
 
 
+def print_options(entries, file=None):
+    for number, entry in enumerate(entries, 1):
+        gender = ','.join(entry['genders']) or 'unspecified'
+        print(f"{number}. {entry['tla']} | {entry['lemma']} | {entry['pos']} | {gender} | {entry['meaning']} | {entry['recommendation_count']} recommendations", file=file)
+
+
+def print_examples(entry, dialect, rows, show_scores=False, show_status=False):
+    print(f"{entry['lemma']} ({entry['tla']}) — {entry['gloss']}")
+    print('Dialect: ' + dialect)
+    print()
+    if not rows:
+        print('No examples to display.')
+    for number, row in enumerate(rows, 1):
+        print(f"{number}. {row['sent']}")
+        print(row['translation'])
+        print('Source: ' + (row.get('title') or row['source']))
+        if show_scores:
+            print(f"Inclusion: {row['inclusion']:.3f} | Ranking: {row['ranking']:.3f}")
+        if show_status:
+            print('Status: ' + row['status'])
+        print()
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('query', help='TLA ID, lemma or exact dictionary form')
     parser.add_argument('--dialect', default='sahidic')
     parser.add_argument('--entry', help='Choose a matching TLA ID')
     parser.add_argument('--list', action='store_true', help='List matching entries without loading examples')
-    parser.add_argument('--top', type=int)
-    parser.add_argument('--set-size', type=int, choices=[3, 5])
+    parser.add_argument('--json', action='store_true', help='Output full JSON records, including TT tokens')
+    parser.add_argument('--scores', action='store_true', help='Show scores in readable output')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--top', type=int, help='Number of ranked recommendations; default: 3')
+    selection.add_argument('--all', action='store_true', help='Show the full candidate table')
+    selection.add_argument('--set-size', type=int, choices=[3, 5])
     args = parser.parse_args()
     catalog = ExampleCatalog()
     try:
@@ -148,7 +175,10 @@ def main():
         if not entries:
             parser.error('No matching lemma or form: ' + args.query)
         if args.list or (len(entries) > 1 and not args.entry and not sys.stdin.isatty()):
-            print(json.dumps(entries, ensure_ascii=False, indent=2))
+            if args.json:
+                print(json.dumps(entries, ensure_ascii=False, indent=2))
+            else:
+                print_options(entries)
             return
         if args.entry:
             tla = args.entry.strip().upper()
@@ -157,9 +187,7 @@ def main():
         elif len(entries) == 1:
             tla = entries[0]['tla']
         else:
-            for number, entry in enumerate(entries, 1):
-                gender = ','.join(entry['genders']) or 'unspecified'
-                print(f"{number}. {entry['tla']} | {entry['lemma']} | {entry['pos']} | {gender} | {entry['meaning']} | {entry['recommendation_count']} recommendations", file=sys.stderr)
+            print_options(entries, file=sys.stderr)
             while True:
                 try:
                     answer = input('TLA ID or option number (Enter to stop): ').strip()
@@ -174,10 +202,13 @@ def main():
                     tla = answer.upper()
                     break
                 print('Choose one of the listed TLA IDs or numbers.', file=sys.stderr)
-        rows = catalog.get_set(tla, args.dialect, args.set_size) if args.set_size else catalog.get_examples(tla, args.dialect, args.top) if args.top is not None else catalog.get_table(tla, args.dialect)
+        rows = catalog.get_set(tla, args.dialect, args.set_size) if args.set_size else catalog.get_table(tla, args.dialect) if args.all else catalog.get_examples(tla, args.dialect, args.top if args.top is not None else 3)
     except (KeyError, ValueError, LookupError) as error:
         parser.error(str(error))
-    print(json.dumps(rows, ensure_ascii=False, indent=2))
+    if args.json:
+        print(json.dumps(rows, ensure_ascii=False, indent=2))
+    else:
+        print_examples(catalog.entry(tla), args.dialect, rows, args.scores, args.all)
 
 
 if __name__ == '__main__':

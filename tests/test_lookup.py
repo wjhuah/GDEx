@@ -48,16 +48,17 @@ class LookupTests(unittest.TestCase):
 
     def test_noninteractive_options_and_explicit_choice(self):
         script = str(Path(__file__).resolve().parents[1] / 'examples.py')
-        options = subprocess.run([sys.executable,script,'ⲁⲗⲟⲩ','--list'],capture_output=True,text=True,check=True)
+        options = subprocess.run([sys.executable,script,'ⲁⲗⲟⲩ','--list','--json'],capture_output=True,text=True,check=True)
         self.assertIn('C49', {e['tla'] for e in json.loads(options.stdout)})
-        result = subprocess.run([sys.executable,script,'ⲁⲗⲟⲩ','--entry','C49','--top','1'],capture_output=True,text=True,check=True)
+        result = subprocess.run([sys.executable,script,'ⲁⲗⲟⲩ','--entry','C49','--top','1','--json'],capture_output=True,text=True,check=True)
         self.assertEqual(json.loads(result.stdout)[0]['tla'], 'C49')
 
     def test_interactive_choice_accepts_tla_id(self):
         output = io.StringIO()
         with patch.object(sys,'argv',['examples.py','ⲁⲗⲟⲩ','--top','1']), patch('sys.stdin.isatty',return_value=True), patch('builtins.input',side_effect=['wrong','C49']), contextlib.redirect_stdout(output), contextlib.redirect_stderr(io.StringIO()):
             main()
-        self.assertEqual(json.loads(output.getvalue())[0]['tla'], 'C49')
+        self.assertIn('(C49)',output.getvalue())
+        self.assertNotIn('\"tokens\"',output.getvalue())
 
 
 if __name__ == '__main__':
