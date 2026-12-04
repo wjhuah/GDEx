@@ -2,38 +2,14 @@
 
 ## 2026-12-04
 
-### PCA deployment update
-
-- [x] Adopt centered PCA for Sahidic set selection, retaining the existing RF inclusion/ranking scores and matched comparison parameters (73 lexical + 27 dependency dimensions; weights 0.25/0.75).
-- [x] Recompute all 5,136 nonempty Sahidic target sets. Three-example membership changed for 1,099 targets; five-example membership changed for 1,179 targets.
-- [x] Rebuild the same 50-target expert packet: 24 targets changed, with 31 examples replaced and 219 retained. Publish a separate ranking-only form; preserve the earlier form and its responses.
-- [Current PCA form — responder link](https://docs.google.com/forms/d/e/1FAIpQLSe4M7mZi0PK5f_-nygfNZ7AzpmsdCJ1Y3yZrnGb1jXRbSqmIg/viewform)
-- [Current PCA form — owner editing link](https://docs.google.com/forms/d/1Uwp6JgsIAoJlqJWxS0HYkVZcyrGSPuTdL-NEeWsVLGw/edit)
-- [x] Verify nested sets and candidate membership globally, all 50 expert sets against the public catalog, and 18 tests with optional ML dependencies installed.
-- [x] Default terminal queries now show PCA-selected Sahidic sets of three. Use `--top 3` for RF ranking order.
-
-The SVD form links and comparison below are retained as the earlier snapshot. Use the PCA form above for new annotations.
-
-
-- [x] Prepare 50 Sahidic entries with five examples each for expert review.
-- [x] Publish a form containing exactly 50 ranking questions. Rank A–E from 1 to 5, using each rank once. The first three examples should combine good individual quality with broad coverage of forms, constructions and uses.
-- [Expert form — responder link](https://docs.google.com/forms/d/e/1FAIpQLScgjCSGpj5KNV0sX4iZi2cuvnZOnlMg-2LOj9uTU5c159Y1eQ/viewform)
-- [Expert form — owner editing link](https://docs.google.com/forms/d/18tezAajN-OzpVddKFF1VXRRzi6fQ-Z8b-Gq3vFrEvtY/edit)
-
-### TF-IDF and dimensionality reduction
-
-BOW uses the three TT units on each side of the target, with position offsets. BOD combines POS/dependency/direction/offset features in that window with the target's incoming and outgoing dependency relations.
-
-Feature counts → TF-IDF → separate lexical and dependency projections → normalization → weighted concatenation → quality/diversity set selection.
-
-TF-IDF gives less weight to features appearing in many contexts. TruncatedSVD projects the sparse TF-IDF matrix directly; the PCA comparison first centers each TF-IDF column, then projects it. These are parallel alternatives. The comparison uses 73 lexical dimensions and 27 dependency dimensions, with lexical/dependency weights 0.25/0.75. SVD parameters were selected on 40 development targets; projection fitting used 120 separate targets. The table summarizes three-example selections for 50 evaluation targets.
+- [x] 73 lexical + 27 dependency dimensions; weights 0.25/0.75
+- [responder link](https://docs.google.com/forms/d/e/1FAIpQLSe4M7mZi0PK5f_-nygfNZ7AzpmsdCJ1Y3yZrnGb1jXRbSqmIg/viewform)
+- [owner link](https://docs.google.com/forms/d/1Uwp6JgsIAoJlqJWxS0HYkVZcyrGSPuTdL-NEeWsVLGw/edit)
 
 | Method | Mean example quality | Lexical feature coverage | Dependency feature coverage | Target-form coverage |
 | --- | ---: | ---: | ---: | ---: |
 | SVD | 0.7603 | 37.26% | 47.05% | 90.87% |
 | PCA | 0.7594 | 37.85% | 47.86% | 90.53% |
-
-Mean quality is the average normalized RF ranking score, clipped to 0–1 using `(score - 1) / 2`. Each coverage metric measures the share of distinct candidate-pool features covered by the selected three examples, averaged across entries. Target-form coverage counts distinct observed target forms. These are automatic comparison measures; expert judgments are pending. PCA reused the SVD dimension allocation, weights and selection constraints, without separate tuning. Its lexical/dependency coverage is slightly higher, while SVD retains slightly higher quality and target-form coverage. Keep the current SVD-based review packet frozen while collecting annotations.
 
 - [ ] Compare wider TT windows (±3, ±5, ±8) on matched candidate pools.
 
