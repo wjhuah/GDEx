@@ -170,5 +170,5 @@
       "relation": "distinct_lexical_senses"
     }
   ],
-  "policy": "Compare only explicitly listed contrasts at one shared TT token. Gender variants, titles and broader/narrower readings remain compatible. Close margins preserve both candidates for review."
+  "policy": "Explicit lexical contrasts at the same aligned TT token set and POS; 0.1 margin. Gender variants, titles and broader/narrower readings remain compatible. Close cases remain in the full table with pending status."
 }
