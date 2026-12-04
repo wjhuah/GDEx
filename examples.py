@@ -165,7 +165,7 @@ def main():
     parser.add_argument('--json', action='store_true', help='Output full JSON records, including TT tokens')
     parser.add_argument('--scores', action='store_true', help='Show scores in readable output')
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument('--top', type=int, help='Number of ranked recommendations; default: 3')
+    selection.add_argument('--top', type=int, help='Number of recommendations in RF ranking order')
     selection.add_argument('--all', action='store_true', help='Show the full candidate table')
     selection.add_argument('--set-size', type=int, choices=[3, 5])
     args = parser.parse_args()
@@ -202,7 +202,16 @@ def main():
                     tla = answer.upper()
                     break
                 print('Choose one of the listed TLA IDs or numbers.', file=sys.stderr)
-        rows = catalog.get_set(tla, args.dialect, args.set_size) if args.set_size else catalog.get_table(tla, args.dialect) if args.all else catalog.get_examples(tla, args.dialect, args.top if args.top is not None else 3)
+        if args.set_size:
+            rows = catalog.get_set(tla, args.dialect, args.set_size)
+        elif args.all:
+            rows = catalog.get_table(tla, args.dialect)
+        elif args.top is not None:
+            rows = catalog.get_examples(tla, args.dialect, args.top)
+        elif 'example_sets' in catalog.entry(tla)['dialects'][args.dialect]:
+            rows = catalog.get_set(tla, args.dialect, 3)
+        else:
+            rows = catalog.get_examples(tla, args.dialect, 3)
     except (KeyError, ValueError, LookupError) as error:
         parser.error(str(error))
     if args.json:

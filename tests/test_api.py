@@ -21,6 +21,10 @@ class CatalogTests(unittest.TestCase):
         ids = lambda rows: {r['catalog_index'] for r in rows}
         self.assertTrue(ids(self.catalog.get_set('C998',size=3)) <= ids(self.catalog.get_set('C998',size=5)) <= ids(self.catalog.get_examples('C998')))
 
+    def test_pca_selection_metadata(self):
+        group = self.catalog.entry('C998')['dialects']['sahidic']
+        self.assertEqual(group['example_sets']['method'], 'fused_pca_20261204')
+
     def test_child_gender(self):
         self.assertTrue(self.catalog.get_examples('C49'))
         self.assertEqual(self.catalog.get_examples('C48'), [])

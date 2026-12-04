@@ -2,7 +2,7 @@ from itertools import combinations
 from collections import Counter
 import unicodedata
 import numpy as np
-from sklearn.decomposition import TruncatedSVD
+from sklearn.decomposition import PCA
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.feature_extraction import DictVectorizer
 from sklearn.feature_extraction.text import TfidfTransformer
@@ -97,12 +97,12 @@ class ContextProjection:
         self.tfidf = TfidfTransformer()
         values = self.tfidf.fit_transform(counts)
         n = min(self.dimensions, *values.shape)
-        self.svd = TruncatedSVD(n_components=n, random_state=self.seed, n_iter=7).fit(values) if values.shape[1] > 1 else None
+        self.pca = PCA(n_components=n, svd_solver='randomized', random_state=self.seed).fit(values.toarray())
         return self
 
     def transform(self, bags):
         values = self.tfidf.transform(self.vectorizer.transform(bags))
-        return normalize(self.svd.transform(values) if self.svd is not None else values.toarray())
+        return normalize(self.pca.transform(values.toarray()))
 
 
 def combine_contexts(words, dependencies, lexical_weight=.25):
