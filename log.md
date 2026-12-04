@@ -2,6 +2,19 @@
 
 ## 2026-12-04
 
+### PCA deployment update
+
+- [x] Adopt centered PCA for Sahidic set selection, retaining the existing RF inclusion/ranking scores and matched comparison parameters (73 lexical + 27 dependency dimensions; weights 0.25/0.75).
+- [x] Recompute all 5,136 nonempty Sahidic target sets. Three-example membership changed for 1,099 targets; five-example membership changed for 1,179 targets.
+- [x] Rebuild the same 50-target expert packet: 24 targets changed, with 31 examples replaced and 219 retained. Publish a separate ranking-only form; preserve the earlier form and its responses.
+- [Current PCA form — responder link](https://docs.google.com/forms/d/e/1FAIpQLSe4M7mZi0PK5f_-nygfNZ7AzpmsdCJ1Y3yZrnGb1jXRbSqmIg/viewform)
+- [Current PCA form — owner editing link](https://docs.google.com/forms/d/1Uwp6JgsIAoJlqJWxS0HYkVZcyrGSPuTdL-NEeWsVLGw/edit)
+- [x] Verify nested sets and candidate membership globally, all 50 expert sets against the public catalog, and 18 tests with optional ML dependencies installed.
+- [x] Default terminal queries now show PCA-selected Sahidic sets of three. Use `--top 3` for RF ranking order.
+
+The SVD form links and comparison below are retained as the earlier snapshot. Use the PCA form above for new annotations.
+
+
 - [x] Prepare 50 Sahidic entries with five examples each for expert review.
 - [x] Publish a form containing exactly 50 ranking questions. Rank A–E from 1 to 5, using each rank once. The first three examples should combine good individual quality with broad coverage of forms, constructions and uses.
 - [Expert form — responder link](https://docs.google.com/forms/d/e/1FAIpQLScgjCSGpj5KNV0sX4iZi2cuvnZOnlMg-2LOj9uTU5c159Y1eQ/viewform)
