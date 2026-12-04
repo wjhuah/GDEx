@@ -1,0 +1,933 @@
+[
+  {
+    "id": "sahidic.ot/23_Isaiah_42.tt#21",
+    "pair_sha256": "dc972325e7e63e631854e115de09defadf3d21b2db2dcb892a4829f5dbea53e3",
+    "tokens": [
+      {
+        "id": "u644",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "aux",
+        "head": "u649",
+        "new_sent": "true"
+      },
+      {
+        "id": "u645",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u646",
+        "new_sent": ""
+      },
+      {
+        "id": "u646",
+        "form": "ϫⲟⲉⲓⲥ",
+        "lemma": "ϫⲟⲉⲓⲥ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "nsubj",
+        "head": "u649",
+        "new_sent": ""
+      },
+      {
+        "id": "u647",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u648",
+        "new_sent": ""
+      },
+      {
+        "id": "u648",
+        "form": "ⲛⲟⲩⲧⲉ",
+        "lemma": "ⲛⲟⲩⲧⲉ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "appos",
+        "head": "u646",
+        "new_sent": ""
+      },
+      {
+        "id": "u649",
+        "form": "ϫⲓϣⲟϫⲛⲉ",
+        "lemma": "ϫⲓϣⲟϫⲛⲉ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "root",
+        "head": "",
+        "new_sent": ""
+      },
+      {
+        "id": "u650",
+        "form": "ϫⲉ",
+        "lemma": "ϫⲉ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "mark",
+        "head": "u653",
+        "new_sent": ""
+      },
+      {
+        "id": "u651",
+        "form": "ⲉϥⲉ",
+        "lemma": "ⲉⲣⲉⲛⲧⲟϥ",
+        "pos": "PRON",
+        "xpos": "AOPT_PPERS",
+        "dep": "nsubj",
+        "head": "u653",
+        "new_sent": ""
+      },
+      {
+        "id": "u652",
+        "form": "ⲧⲙ",
+        "lemma": "ⲧⲙ",
+        "pos": "ADV",
+        "xpos": "NEG",
+        "dep": "advmod",
+        "head": "u653",
+        "new_sent": ""
+      },
+      {
+        "id": "u653",
+        "form": "ⲁⲉⲓⲟ",
+        "lemma": "ⲁⲉⲓⲟ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "advcl",
+        "head": "u649",
+        "new_sent": ""
+      },
+      {
+        "id": "u654",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u657",
+        "new_sent": ""
+      },
+      {
+        "id": "u655",
+        "form": "ⲛ",
+        "lemma": "ⲛⲧⲉ",
+        "pos": "AUX",
+        "xpos": "ACONJ",
+        "dep": "aux",
+        "head": "u657",
+        "new_sent": ""
+      },
+      {
+        "id": "u656",
+        "form": "ϥ",
+        "lemma": "ⲛⲧⲟϥ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u657",
+        "new_sent": ""
+      },
+      {
+        "id": "u657",
+        "form": "ϫⲓⲥⲉ",
+        "lemma": "ϫⲓⲥⲉ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "conj",
+        "head": "u653",
+        "new_sent": ""
+      },
+      {
+        "id": "u658",
+        "form": "ⲛ",
+        "lemma": "ⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u660",
+        "new_sent": ""
+      },
+      {
+        "id": "u659",
+        "form": "ⲟⲩ",
+        "lemma": "ⲟⲩ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u660",
+        "new_sent": ""
+      },
+      {
+        "id": "u660",
+        "form": "ⲥⲙⲟⲩ",
+        "lemma": "ⲥⲙⲟⲩ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "obj",
+        "head": "u657",
+        "new_sent": ""
+      }
+    ],
+    "sent": "ⲁⲡϫⲟⲉⲓⲥ ⲡⲛⲟⲩⲧⲉ ϫⲓϣⲟϫⲛⲉ ϫⲉⲉϥⲉⲧⲙⲁⲉⲓⲟ ⲁⲩⲱ ⲛϥϫⲓⲥⲉ ⲛⲟⲩⲥⲙⲟⲩ",
+    "original_groups": [
+      "ⲁⲡϫⲟⲉⲓⲥ",
+      "ⲡⲛⲟⲩⲧⲉ",
+      "ϫⲓϣⲟϫⲛⲉ",
+      "ϫⲉⲉϥⲉⲧⲙⲁⲉⲓⲟ",
+      "ⲁⲩⲱ",
+      "ⲛϥϫⲓⲥⲉ",
+      "ⲛⲟⲩⲥⲙⲟⲩ"
+    ],
+    "provenance": {
+      "method": "source_clause_boundary_realignment",
+      "moved_token_ids": [
+        "u661",
+        "u662",
+        "u663",
+        "u664"
+      ],
+      "from_span": "sahidic.ot/23_Isaiah_42.tt#21",
+      "to_span": "sahidic.ot/23_Isaiah_42.tt#22",
+      "evidence": "And I saw occurs in the following English verse; preserve the original TT IDs and dependency arcs.",
+      "expert_verified": false
+    }
+  },
+  {
+    "id": "sahidic.ot/23_Isaiah_42.tt#22",
+    "pair_sha256": "6c44c5df80173eff97ea199d30b67b40ae92e565579085f65e549848ccbab1d9",
+    "tokens": [
+      {
+        "id": "u661",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u664",
+        "new_sent": ""
+      },
+      {
+        "id": "u662",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "AUX",
+        "xpos": "APST",
+        "dep": "aux",
+        "head": "u664",
+        "new_sent": ""
+      },
+      {
+        "id": "u663",
+        "form": "ⲓ",
+        "lemma": "ⲁⲛⲟⲕ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u664",
+        "new_sent": ""
+      },
+      {
+        "id": "u664",
+        "form": "ⲛⲁⲩ",
+        "lemma": "ⲛⲁⲩ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "conj",
+        "head": "u649",
+        "new_sent": ""
+      },
+      {
+        "id": "u665",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u671",
+        "new_sent": "true"
+      },
+      {
+        "id": "u666",
+        "form": "ⲉⲓⲥ",
+        "lemma": "ⲉⲓⲥ",
+        "pos": "PART",
+        "xpos": "PTC",
+        "dep": "advmod",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u667",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u668",
+        "new_sent": ""
+      },
+      {
+        "id": "u668",
+        "form": "ⲗⲁⲟⲥ",
+        "lemma": "ⲗⲁⲟⲥ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "dislocated",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u669",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "AUX",
+        "xpos": "APST",
+        "dep": "aux",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u670",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u671",
+        "form": "ϣⲟⲗϥ",
+        "lemma": "ϣⲟⲗϥ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "root",
+        "head": "",
+        "new_sent": ""
+      },
+      {
+        "id": "u672",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u673",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "AUX",
+        "xpos": "APST",
+        "dep": "aux",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u674",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u675",
+        "form": "ⲧⲟⲣϥ",
+        "lemma": "ⲧⲟⲣϥ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "conj",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u676",
+        "form": "ⲧ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u677",
+        "new_sent": ""
+      },
+      {
+        "id": "u677",
+        "form": "ϭⲟⲣϭⲥ",
+        "lemma": "ϭⲟⲣϭⲥ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "obj",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u678",
+        "form": "ⲅⲁⲣ",
+        "lemma": "ⲅⲁⲣ",
+        "pos": "PART",
+        "xpos": "PTC",
+        "dep": "advmod",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u679",
+        "form": "ϩⲛ",
+        "lemma": "ϩⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u681",
+        "new_sent": ""
+      },
+      {
+        "id": "u680",
+        "form": "ⲛ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u681",
+        "new_sent": ""
+      },
+      {
+        "id": "u681",
+        "form": "ⲧⲁⲙⲉⲓⲟⲛ",
+        "lemma": "ⲧⲁⲙⲉⲓⲟⲛ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "nmod",
+        "head": "u677",
+        "new_sent": ""
+      },
+      {
+        "id": "u682",
+        "form": "ϩⲙ",
+        "lemma": "ϩⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u683",
+        "new_sent": ""
+      },
+      {
+        "id": "u683",
+        "form": "ⲙⲁ",
+        "lemma": "ⲙⲁ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "obl",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u684",
+        "form": "ⲛⲓⲙ",
+        "lemma": "ⲛⲓⲙ",
+        "pos": "PRON",
+        "xpos": "PINT",
+        "dep": "det",
+        "head": "u683",
+        "new_sent": ""
+      },
+      {
+        "id": "u685",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u688",
+        "new_sent": ""
+      },
+      {
+        "id": "u686",
+        "form": "ϩⲛ",
+        "lemma": "ϩⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u688",
+        "new_sent": ""
+      },
+      {
+        "id": "u687",
+        "form": "ⲛ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u688",
+        "new_sent": ""
+      },
+      {
+        "id": "u688",
+        "form": "ⲏⲓ",
+        "lemma": "ⲏⲓ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "conj",
+        "head": "u683",
+        "new_sent": ""
+      },
+      {
+        "id": "u689",
+        "form": "ϩⲓ",
+        "lemma": "ϩⲓ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u691",
+        "new_sent": ""
+      },
+      {
+        "id": "u690",
+        "form": "ⲟⲩ",
+        "lemma": "ⲟⲩ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u691",
+        "new_sent": ""
+      },
+      {
+        "id": "u691",
+        "form": "ⲥⲟⲡ",
+        "lemma": "ⲥⲟⲡ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "obl",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u692",
+        "form": "ϩⲙ",
+        "lemma": "ϩⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u694",
+        "new_sent": ""
+      },
+      {
+        "id": "u693",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "det",
+        "head": "u694",
+        "new_sent": ""
+      },
+      {
+        "id": "u694",
+        "form": "ⲙⲁ",
+        "lemma": "ⲙⲁ",
+        "pos": "NOUN",
+        "xpos": "N",
+        "dep": "obl",
+        "head": "u675",
+        "new_sent": ""
+      },
+      {
+        "id": "u695",
+        "form": "ⲛⲧ",
+        "lemma": "ⲉⲧⲉⲣⲉ",
+        "pos": "SCONJ",
+        "xpos": "CREL",
+        "dep": "mark",
+        "head": "u698",
+        "new_sent": ""
+      },
+      {
+        "id": "u696",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "AUX",
+        "xpos": "APST",
+        "dep": "aux",
+        "head": "u698",
+        "new_sent": ""
+      },
+      {
+        "id": "u697",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u698",
+        "new_sent": ""
+      },
+      {
+        "id": "u698",
+        "form": "ϩⲟⲡ",
+        "lemma": "ϩⲱⲡ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "acl:relcl",
+        "head": "u694",
+        "new_sent": ""
+      },
+      {
+        "id": "u699",
+        "form": "ⲟⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "obj",
+        "head": "u698",
+        "new_sent": ""
+      },
+      {
+        "id": "u700",
+        "form": "ⲛϩⲏⲧ",
+        "lemma": "ϩⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u701",
+        "new_sent": ""
+      },
+      {
+        "id": "u701",
+        "form": "ϥ",
+        "lemma": "ⲛⲧⲟϥ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "obl",
+        "head": "u698",
+        "new_sent": ""
+      },
+      {
+        "id": "u702",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u705",
+        "new_sent": ""
+      },
+      {
+        "id": "u703",
+        "form": "ⲁ",
+        "lemma": "ⲁ",
+        "pos": "AUX",
+        "xpos": "APST",
+        "dep": "aux",
+        "head": "u705",
+        "new_sent": ""
+      },
+      {
+        "id": "u704",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u705",
+        "new_sent": ""
+      },
+      {
+        "id": "u705",
+        "form": "ϣⲱⲡⲉ",
+        "lemma": "ϣⲱⲡⲉ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "conj",
+        "head": "u671",
+        "new_sent": ""
+      },
+      {
+        "id": "u706",
+        "form": "ⲉ",
+        "lemma": "ⲉⲣⲉ",
+        "pos": "SCONJ",
+        "xpos": "CCIRC",
+        "dep": "mark",
+        "head": "u708",
+        "new_sent": ""
+      },
+      {
+        "id": "u707",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERS",
+        "dep": "nsubj",
+        "head": "u708",
+        "new_sent": ""
+      },
+      {
+        "id": "u708",
+        "form": "ϣⲱⲗ",
+        "lemma": "ϣⲱⲗ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "advcl",
+        "head": "u705",
+        "new_sent": ""
+      },
+      {
+        "id": "u709",
+        "form": "ⲉ",
+        "lemma": "ⲛⲧⲟ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "mark",
+        "head": "u710",
+        "new_sent": ""
+      },
+      {
+        "id": "u710",
+        "form": "ⲙⲛ",
+        "lemma": "ⲙⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "advcl",
+        "head": "u708",
+        "new_sent": ""
+      },
+      {
+        "id": "u711",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "nsubj",
+        "head": "u710",
+        "new_sent": ""
+      },
+      {
+        "id": "u712",
+        "form": "ⲉⲧ",
+        "lemma": "ⲉⲧⲉⲣⲉ",
+        "pos": "SCONJ",
+        "xpos": "CREL",
+        "dep": "mark",
+        "head": "u713",
+        "new_sent": ""
+      },
+      {
+        "id": "u713",
+        "form": "ⲛⲟⲩϩⲙ",
+        "lemma": "ⲛⲟⲩϩⲙ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "acl:relcl",
+        "head": "u711",
+        "new_sent": ""
+      },
+      {
+        "id": "u714",
+        "form": "ⲙⲙⲟ",
+        "lemma": "ⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u715",
+        "new_sent": ""
+      },
+      {
+        "id": "u715",
+        "form": "ⲟⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "obl",
+        "head": "u713",
+        "new_sent": ""
+      },
+      {
+        "id": "u716",
+        "form": "ⲛ",
+        "lemma": "ⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u717",
+        "new_sent": ""
+      },
+      {
+        "id": "u717",
+        "form": "ⲧⲱⲣⲡ",
+        "lemma": "ⲧⲱⲣⲡ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "obl",
+        "head": "u713",
+        "new_sent": ""
+      },
+      {
+        "id": "u718",
+        "form": "ⲁⲩⲱ",
+        "lemma": "ⲁⲩⲱ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "cc",
+        "head": "u720",
+        "new_sent": ""
+      },
+      {
+        "id": "u719",
+        "form": "ⲙⲛ",
+        "lemma": "ⲙⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u720",
+        "new_sent": ""
+      },
+      {
+        "id": "u720",
+        "form": "ⲡ",
+        "lemma": "ⲡ",
+        "pos": "DET",
+        "xpos": "ART",
+        "dep": "conj",
+        "head": "u710",
+        "new_sent": ""
+      },
+      {
+        "id": "u721",
+        "form": "ⲉⲧ",
+        "lemma": "ⲉⲧⲉⲣⲉ",
+        "pos": "SCONJ",
+        "xpos": "CREL",
+        "dep": "mark",
+        "head": "u722",
+        "new_sent": ""
+      },
+      {
+        "id": "u722",
+        "form": "ϫⲱ",
+        "lemma": "ϫⲱ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "acl:relcl",
+        "head": "u720",
+        "new_sent": ""
+      },
+      {
+        "id": "u723",
+        "form": "ⲙⲙⲟ",
+        "lemma": "ⲛ",
+        "pos": "ADP",
+        "xpos": "PREP",
+        "dep": "case",
+        "head": "u724",
+        "new_sent": ""
+      },
+      {
+        "id": "u724",
+        "form": "ⲥ",
+        "lemma": "ⲛⲧⲟⲥ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "expl",
+        "head": "u722",
+        "new_sent": ""
+      },
+      {
+        "id": "u725",
+        "form": "ϫⲉ",
+        "lemma": "ϫⲉ",
+        "pos": "CCONJ",
+        "xpos": "CONJ",
+        "dep": "mark",
+        "head": "u726",
+        "new_sent": ""
+      },
+      {
+        "id": "u726",
+        "form": "ⲕⲁⲁ",
+        "lemma": "ⲕⲱ",
+        "pos": "VERB",
+        "xpos": "V",
+        "dep": "ccomp",
+        "head": "u722",
+        "new_sent": ""
+      },
+      {
+        "id": "u727",
+        "form": "ⲩ",
+        "lemma": "ⲛⲧⲟⲟⲩ",
+        "pos": "PRON",
+        "xpos": "PPERO",
+        "dep": "obj",
+        "head": "u726",
+        "new_sent": ""
+      },
+      {
+        "id": "u728",
+        "form": "ⲉϩⲣⲁⲓ",
+        "lemma": "ⲉϩⲣⲁⲓ",
+        "pos": "ADV",
+        "xpos": "ADV",
+        "dep": "advmod",
+        "head": "u726",
+        "new_sent": ""
+      }
+    ],
+    "sent": "ⲁⲩⲱ ⲁⲓⲛⲁⲩ ⲁⲩⲱ ⲉⲓⲥ ⲡⲗⲁⲟⲥ ⲁⲩϣⲟⲗϥ ⲁⲩⲱ ⲁⲩⲧⲟⲣϥ ⲧϭⲟⲣϭⲥ ⲅⲁⲣ ϩⲛⲛⲧⲁⲙⲉⲓⲟⲛ ϩⲙⲙⲁ ⲛⲓⲙ ⲁⲩⲱ ϩⲛⲛⲏⲓ ϩⲓⲟⲩⲥⲟⲡ ϩⲙⲡⲙⲁ ⲛⲧⲁⲩϩⲟⲡⲟⲩ ⲛϩⲏⲧϥ ⲁⲩⲱ ⲁⲩϣⲱⲡⲉ ⲉⲩϣⲱⲗ ⲉⲙⲛⲡⲉⲧⲛⲟⲩϩⲙ ⲙⲙⲟⲟⲩ ⲛⲧⲱⲣⲡ ⲁⲩⲱ ⲙⲛⲡⲉⲧϫⲱ ⲙⲙⲟⲥ ϫⲉⲕⲁⲁⲩ ⲉϩⲣⲁⲓ",
+    "original_groups": [
+      "ⲁⲩⲱ",
+      "ⲁⲓⲛⲁⲩ",
+      "ⲁⲩⲱ",
+      "ⲉⲓⲥ",
+      "ⲡⲗⲁⲟⲥ",
+      "ⲁⲩϣⲟⲗϥ",
+      "ⲁⲩⲱ",
+      "ⲁⲩⲧⲟⲣϥ",
+      "ⲧϭⲟⲣϭⲥ",
+      "ⲅⲁⲣ",
+      "ϩⲛⲛⲧⲁⲙⲉⲓⲟⲛ",
+      "ϩⲙⲙⲁ",
+      "ⲛⲓⲙ",
+      "ⲁⲩⲱ",
+      "ϩⲛⲛⲏⲓ",
+      "ϩⲓⲟⲩⲥⲟⲡ",
+      "ϩⲙⲡⲙⲁ",
+      "ⲛⲧⲁⲩϩⲟⲡⲟⲩ",
+      "ⲛϩⲏⲧϥ",
+      "ⲁⲩⲱ",
+      "ⲁⲩϣⲱⲡⲉ",
+      "ⲉⲩϣⲱⲗ",
+      "ⲉⲙⲛⲡⲉⲧⲛⲟⲩϩⲙ",
+      "ⲙⲙⲟⲟⲩ",
+      "ⲛⲧⲱⲣⲡ",
+      "ⲁⲩⲱ",
+      "ⲙⲛⲡⲉⲧϫⲱ",
+      "ⲙⲙⲟⲥ",
+      "ϫⲉⲕⲁⲁⲩ",
+      "ⲉϩⲣⲁⲓ"
+    ],
+    "provenance": {
+      "method": "source_clause_boundary_realignment",
+      "moved_token_ids": [
+        "u661",
+        "u662",
+        "u663",
+        "u664"
+      ],
+      "from_span": "sahidic.ot/23_Isaiah_42.tt#21",
+      "to_span": "sahidic.ot/23_Isaiah_42.tt#22",
+      "evidence": "And I saw occurs in the following English verse; preserve the original TT IDs and dependency arcs.",
+      "expert_verified": false
+    }
+  }
+]

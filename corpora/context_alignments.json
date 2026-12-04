@@ -1,0 +1,3168 @@
+[
+  {
+    "dialect": "sahidic",
+    "text_sha256": "90fdc9fa8bb3575d84c82d520ee30dc12855dc55328b98403848c567115df63c",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.003.n138.blame.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "82b298b69be3d31275d9eafc2524619edd58a2456de7d82514465a4927c9cde3",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.003.n138.blame.tt#6",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "717d37833ec18357d8a782e759017ddbbb07d2fb45b918895a27bf4bafc77345",
+    "token_index": 11,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.004.poemen.65.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "58aa06837763247befb1c9fd5de96f3d25d7d802d977406606ff015247a509e4",
+    "token_index": 12,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.004.poemen.65.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "53698970174cd1d15b9a6b270ec0c086e48afdfeea547f261a8f157ca884adf8",
+    "token_index": 22,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.014.hyperechius.04.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "7d0348317ab17f34a198cd043b9816aa8ba3236f831a14709aa2faa00d1feffb",
+    "token_index": 19,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.017.n148.cellar.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "1f160feaa848924b33a1c9ecfc79347a5031273c68970729056976b5676efcff",
+    "token_index": 5,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.017.n148.cellar.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ce36b9b4df48110eb11a0924fcff77a591be0369e23a31270fdcd6806151e0a3",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.017.n148.cellar.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a62d9c1952987dcf28af5feedc9a267763f2e2845718d2f98ffc1d2013416d1f",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.018.n372.anger.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "08429120e871d0a609b3f8d3a2ecfe53dd8a2e90ea1f6619b928220a409d03e1",
+    "token_index": 14,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.019.n161.presbyter.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "3cad9e83c6729d1f1729b5a7635fdc966402e772c5b0662a996dda6f28c03b7d",
+    "token_index": 9,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.019.n161.presbyter.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "675f6abbceba4de6b84a5f245c95c46b4e791467483a1fc725e4f27bcf8cbe2e",
+    "token_index": 8,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.020.n373.failings.tt#8",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "01bb826d725f1475187d6684120865544bd00be5dd237d0a91bbb36ab70163b6",
+    "token_index": 4,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.027.pistamon.01.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ebb31fd994f06d9dded9683a2e54783df8b688f97356589c0c1455d57abfedc6",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.027.pistamon.01.tt#6",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "11458c031b9cc515d1bd59e76dde7d296e4ef2d91384e8d23d0f8c8689b358f8",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.028.serapion.02.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "cb34fedc8bfdac7f5ea3c976245a19677372eb866ee22330c04b1be82f0e8753",
+    "token_index": 1,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.034.theodore-pherme.02.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "6ae759a977cd62afd7fa152a7784db5846adb56c4a9777fd08352d602d5c2161",
+    "token_index": 4,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.035.theodore-pherme.24.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "5b9f76cc89002fee0943b89679c0ff9176abe42f48badae0fbbd0b9f011985eb",
+    "token_index": 4,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.045.n192.temptation.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d92490b2b4055de70c775274bc8b474d0200c0555c7187226c86f0226d493b32",
+    "token_index": 7,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.052.abraham.01.tt#11",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a4d4c0b4c36bca708dcca63478b7fd4c1b2f811c93a2bcb6abedec9ebcbf00a4",
+    "token_index": 12,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.055.daniel.01.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "5eb3f5669b67881b9b64c2d044407ef2a2fd15321b472872895ac82335613bd7",
+    "token_index": 13,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.056.daniel.06.tt#6",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "251d02282ec83cb5afc02ba962266545b3108393d205b7d7105daedc0f98e17d",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.068.n387.salvation.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "c3081c04dbfe6a16e7eee302baace959b9d5bb3f3b665b8c8b71b0cb74dd7c6e",
+    "token_index": 28,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.069.n242.asceticism.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "6338a3811788b340467d235f6925a7f5294abaa04e337fd92abd5b78f3667ee3",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.070.n243.anchorite.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "035249c4041bcdf7e3c925e829a656efa7b2991c6d081b26883880afa88eb123",
+    "token_index": 11,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.070.n243.anchorite.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "8d89664602076a42a109676bd715ce2969bf2e7ea813f632fa31981232cd4c98",
+    "token_index": 3,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.083.jkolobos.10.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a00a7f677f597be91d0d005de38442881ba4a9e00eaf182689bdbf2de5b66f39",
+    "token_index": 2,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.083.jkolobos.10.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "58d2b9ffced492500b873fbca4b34aef45e73f59cffb83a62f4648c104e83fa6",
+    "token_index": 1,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "1e406152ea881bdeb65ac0ca4551e57b14683802765af044745d5f644ef26d5d",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d36943c4f744d3f1bf201ae0f3eae301ab13e8bf9585d2850dc210575895a6dd",
+    "token_index": 7,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "e4e5e42c2c626729af53ca8b125059b5074d7c1e4e769f322bf5a63bac773eb6",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#9",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "bf9648741e2a4e81c165dd5f87205851d897e1049a827a304d3beadc7c56266a",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#10",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "b65039be273ecefe4d01847a3246472602b79762ae3b13be4bb4b3bd0f2a3358",
+    "token_index": 7,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#16",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d55d68a3e6f4e456fcffff6b589910cefe39b1b77be92f43c39c193642c6c0d3",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#23",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d55d68a3e6f4e456fcffff6b589910cefe39b1b77be92f43c39c193642c6c0d3",
+    "token_index": 15,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#23",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "68bcf3cd4380f21d9cca6b561c8fc106529ba06f941ae4decc7725af4b04c059",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#25",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "aed6d32fa6506fbb2b55ef0502ecb17f5db6f7e3d9eca5999df2be00aefeb707",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.094.n286.charity.tt#29",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a716886b8e768254b4aeae571151210d6b97efa9425277e64414322e5f4e651e",
+    "token_index": 10,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "6ef0f08839e0898464d53918515473a9f3989c7077789126061270bf4e81f063",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0f1b8a96630250cedef27c872c22b22208e054771813f870f09967575c8f19b4",
+    "token_index": 13,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#4",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "33b9ca697c0e636e75e0c4c3c547905cf5f7dfe9193bb1d318dee338b808347f",
+    "token_index": 1,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#7",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "24124b9cc5c72be8e111f93ebd92339e46e187614c0cf7dc96b23586fa1bf4b0",
+    "token_index": 13,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#12",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "f1c1669fc05ee25e81f24b2f6d971691236977b27a97ce0795c95fc7f2b8d238",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#13",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "7936005345c9f4df7b494b7e6dc4be66c7e2c2b08908293fee0671ddf21c2b78",
+    "token_index": 1,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#17",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "002038c77ce3b49662aa0302d02c6293355aa047073678705a1016549437f9f8",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.096.n281.bread.tt#19",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "7e0c729b624afa5a3277499b3bf55103f8fd259c35f6d50fd859bf849395f4b5",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.099.n293.temptation.tt#11",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "e5f8a99807c0f8853db51334f8416fba8375fea116b290430828fe179cbdafb5",
+    "token_index": 4,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.099.n293.temptation.tt#13",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "821e03642e3d92f12c5a70d3360d8a73a0db2c4902b2c32be3fe3a0f410a2d5a",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.099.n293.temptation.tt#15",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a78d86958ddcef791fe4408ebdc40233c5cf7f086ff3ceddc3718ef58f2d6f14",
+    "token_index": 0,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.100.n294.crocodiles.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d24fb9e211fa6ad0a3f3adf54fcd90f50637bd43d1a25f679c909971ec1cf1a7",
+    "token_index": 1,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.100.n294.crocodiles.tt#8",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "6c57e4102603a302fad1c087b9744d59a780a5ee28abb913eead23aed399708b",
+    "token_index": 3,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.100.n294.crocodiles.tt#14",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "41582c0626d5d992da2ac80f1d3555c6ae2ca6f721c5ce4c293ee97f64390188",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.107.paul-great.02.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "1ca8ad1f3b8e0a4e2a3228941a4de0c46d0e7c72caae872e2ae0e101323d44ab",
+    "token_index": 8,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.108.poemen.041.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "4d074827688231a7ba8c35f8b516a773416c1194cd608a8b2382a1cae9a14057",
+    "token_index": 6,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.114.theophilus.02.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2785bd0f1c0cdaddedba78b0a1be2bec864b20a04bc6eac4c4760f741d1a5a7a",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.115.pistus.1.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2785bd0f1c0cdaddedba78b0a1be2bec864b20a04bc6eac4c4760f741d1a5a7a",
+    "token_index": 20,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.115.pistus.1.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2fae96ed51f4e22980323cbf3758619cae36f55e927d3a8dc40270f05449aae2",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.117.Sisoes.09.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a2ff36aebfe910f12f9576ae16701b773ead5c9a367dc6a80ea7eed25851238f",
+    "token_index": 8,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.118.Sisoes.11.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "222e5e8e5cd4b80460c2f80fe2a986107eaaf6e3fd36616098afdc1926fd5b81",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.120.sisoes.13.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "14ab9774956f3bb41d3a5f5209b318095e608a1c6f69588e2bd582856f8efbe9",
+    "token_index": 9,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.129.n331.humility.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "85af556a4e79be0c81c4c9701f71df109973c97a458f413924b62e258eead9e9",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.131.n301.joshua.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ff7dde5e440077e9155269c8777ce8354e3665b32886603e7c7aa4f93e8cdd7f",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.133.n303.words.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ff7dde5e440077e9155269c8777ce8354e3665b32886603e7c7aa4f93e8cdd7f",
+    "token_index": 9,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.133.n303.words.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "8096659830b872a7f7d603fa087f55badde60069c6defbc11090e81abac5477d",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.133.n303.words.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "485ba81560cb4e6c79dbd3efa1b3aad634f2b3cc600097309cd77b31884faec4",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.133.n303.words.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2881fab871a6ee2c4e8b926dd29a774b717bfc9c72cc75f663aac51c621226f1",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.134.n304.humility.tt#3",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "85af556a4e79be0c81c4c9701f71df109973c97a458f413924b62e258eead9e9",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.137.p.263.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "82b298b69be3d31275d9eafc2524619edd58a2456de7d82514465a4927c9cde3",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.137.p.263.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "85af556a4e79be0c81c4c9701f71df109973c97a458f413924b62e258eead9e9",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.138.unid.soil.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "90fdc9fa8bb3575d84c82d520ee30dc12855dc55328b98403848c567115df63c",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.139.n306.dog.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "7bdb25ffd5ea1c878967a7aa39cd87622e9ae4bfb8df19b9a817446d910f4fb8",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.139.n306.dog.tt#4",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0bd1cd2b23de80552d86d34922972dc9306d90c92aa0bb50987b68c5000f6901",
+    "token_index": 11,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.139.n306.dog.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0ef2c60e6e757eefc6db206bc7f551dce27c011981138734d6fcd0517342fec6",
+    "token_index": 7,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.143.n310.gabriel.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "3880f62a867b0286223c85a98c372a48553a08453468e205cf53ccb0a792e0f3",
+    "token_index": 13,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/AP.143.n310.gabriel.tt#5",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "843e8f2289b5cb8705cb8f0ded584f4b80311b6531bbeff24ddee24997d99062",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.072.n245.discipleship.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "86a3bf0cb57afbff1a901e706368115270991f1f93ee84aae309fbb4fd5631d9",
+    "token_index": 20,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.091.n277.birds.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "e3f518b7efe7a7dfaa3f7a13b2ad522b685fca5f7954b6327ac003e60d3618bd",
+    "token_index": 2,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.092.n278.thoughts.tt#1",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "7125f0faa118fce55f98406146e7daf5a2a9a1f9a198316cada6b683a53b1843",
+    "token_index": 6,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.092.n278.thoughts.tt#15",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "eda8f0c271411a541c0eabc16642c9cad81da2b227a4fcf89cb0422762ff8298",
+    "token_index": 3,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.093.n279.death.tt#2",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "f543a8e1737cbedfd9b62d3b410abd8cfd194f9d5eef95253d686c4fb78b594f",
+    "token_index": 11,
+    "expected_form": "ⲥⲛⲏⲩ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3584"
+    ],
+    "source": "AP/apophthegmata.patrum_TT/ap.093.n279.death.tt#7",
+    "rationale": "Brother in an apophthegm monastic-dialogue context; title entry retained separately from kinship.",
+    "reference": "Apophthegmata Patrum source context; dictionary C3584 title subcategory",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "8d6bef68d009f78df1214a916c4821d3f3864b147cc556fdb451c06297f651f5",
+    "token_index": 10,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "coptic-treebank/coptic.treebank_TT/XH204-216.tt#39",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ec08cbd238366bc3329431c35b0f68ac072d12b645ef37a40cf24cb3bfcfca04",
+    "token_index": 23,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "life-phib/life.phib_TT/life.phib.01.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "5b74975d35a6652f800fcca17343382f6b2b3c25d55a6ce97df673ad421a8c23",
+    "token_index": 30,
+    "expected_form": "ϩⲓⲉ",
+    "expected_lemma": "ϩⲓⲉ",
+    "scope": [
+      "C6391",
+      "C6392",
+      "C6394"
+    ],
+    "accepted": [
+      "C6392"
+    ],
+    "source": "pistis-sophia/pistis.sophia_TT/pistis.sophia_book_4_part1.tt#15",
+    "rationale": "Steering implement in ship/steering metaphor; Sahidic masculine rudder entry. Preserve the feminine sibling separately.",
+    "reference": "Crum 2109.txt, 645b; James 3:4; Acts 27:40; PS354 ship serpents",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "fe3413a2077e3052351949421045f86d8162eef9c2967b5987176b95ac9e72ff",
+    "token_index": 12,
+    "expected_form": "ϩⲓⲉ",
+    "expected_lemma": "ϩⲓⲉ",
+    "scope": [
+      "C6391",
+      "C6392",
+      "C6394"
+    ],
+    "accepted": [
+      "C6392"
+    ],
+    "source": "pistis-sophia/pistis.sophia_TT/pistis.sophia_book_4_part1.tt#29",
+    "rationale": "Steering implement in ship/steering metaphor; Sahidic masculine rudder entry. Preserve the feminine sibling separately.",
+    "reference": "Crum 2109.txt, 645b; James 3:4; Acts 27:40; PS354 ship serpents",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d8bc32005e71953a30d5dc320671493e41aa4cf8ef203cf265f19bbc475b7d74",
+    "token_index": 2,
+    "expected_form": "ϩⲓⲉ",
+    "expected_lemma": "ϩⲓⲉ",
+    "scope": [
+      "C6391",
+      "C6392",
+      "C6394"
+    ],
+    "accepted": [
+      "C6392"
+    ],
+    "source": "pseudo-athanasius-discourses/pseudo.athanasius.discourses_TT/matthew20.tt#134",
+    "rationale": "Steering implement in ship/steering metaphor; Sahidic masculine rudder entry. Preserve the feminine sibling separately.",
+    "reference": "Crum 2109.txt, 645b; James 3:4; Acts 27:40; PS354 ship serpents",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "f4f1b88dc76d35b37f14b21fd3673b65b72f2b29ac12d3f3a7a1f7f4496236b0",
+    "token_index": 12,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "pseudo-basil/pseudo.basil_TT/pseudo.basil.temple.tt#94",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0feb49ad7cb2760633047fa17219ef16a4e5a600acc79a4496541d9823797d46",
+    "token_index": 5,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3583"
+    ],
+    "source": "sahidic.ot/01_Genesis_04.tt#12",
+    "rationale": "Explicit kinship or general non-title brother construction; retain the monastic-title entry separately.",
+    "reference": "Source Coptic and English kinship context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ad5ef5fdbcf7c891eae8a86651534625890ea610737bb6a5405f11580f287650",
+    "token_index": 45,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3583"
+    ],
+    "source": "sahidic.ot/01_Genesis_27.tt#24",
+    "rationale": "Explicit kinship or general non-title brother construction; retain the monastic-title entry separately.",
+    "reference": "Source Coptic and English kinship context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "38e7e1874ad432c0ebdce3807191db310b643a0f5c5e76ffab1b011fea734e1c",
+    "token_index": 11,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "sahidic.ot/01_Genesis_32.tt#16",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "92a073d48970ae2176b594e9f2e56eb3cd97fd70ef1ffc90fbd9376a0d85f0f3",
+    "token_index": 8,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "sahidic.ot/01_Genesis_41.tt#17",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "92a073d48970ae2176b594e9f2e56eb3cd97fd70ef1ffc90fbd9376a0d85f0f3",
+    "token_index": 20,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "sahidic.ot/01_Genesis_41.tt#17",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "3430064b36cffdced363b176dbaf4ce6b412dec7ef05d7ca1f98c194ea57ad4f",
+    "token_index": 4,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3583"
+    ],
+    "source": "sahidic.ot/01_Genesis_43.tt#13",
+    "rationale": "Explicit kinship or general non-title brother construction; retain the monastic-title entry separately.",
+    "reference": "Source Coptic and English kinship context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "527b8c991a05e6724ef719fcff2f8512ccaf1454301b831e2ba48584a1e1cd83",
+    "token_index": 8,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3583"
+    ],
+    "source": "sahidic.ot/05_Deuteronomy_23.tt#8",
+    "rationale": "Explicit kinship or general non-title brother construction; retain the monastic-title entry separately.",
+    "reference": "Source Coptic and English kinship context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "39cd86f3d9e220a25713400db1e4d37bec68b373706ec695581293edb2ec1b85",
+    "token_index": 33,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/06_Joshua_11.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "08811f1d48c9f9b264b9fc0749f2d4d1e28976264dbb681040069effa94c316d",
+    "token_index": 40,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/06_Joshua_12.tt#7",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "1c9da12e7b71a5bc2ee48cd877c7413e6f4fc04175d4a480209573814ad8650a",
+    "token_index": 18,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/06_Joshua_13.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "373ff96bea6936b4442839fd2c5c1419f7c8ef675c9a5259f67157dc7b6d76cb",
+    "token_index": 12,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/06_Joshua_13.tt#6",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "c1224ab9ade72bc18a7cc19cef4c25e4382622915b39be6394759811cbe47c09",
+    "token_index": 23,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/07_Judges_03.tt#3",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "3dfb50f302da29e21f721cd9b8c5ee0cf32addf72eaaffb64de8d127552ba143",
+    "token_index": 44,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/07_Judges_09.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "9dcd3f0218366ac83c389c218e9bef6304928fae09c7696eed3860315a5e71e7",
+    "token_index": 32,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/12_II_Kings_14.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "9dcd3f0218366ac83c389c218e9bef6304928fae09c7696eed3860315a5e71e7",
+    "token_index": 44,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/12_II_Kings_14.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "9dcd3f0218366ac83c389c218e9bef6304928fae09c7696eed3860315a5e71e7",
+    "token_index": 73,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/12_II_Kings_14.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "3ed3b7431321a6a6c3d6ca85f094197fc87ed6551267b65c98d47c7ec8e84284",
+    "token_index": 2,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "sahidic.ot/18_Job_21.tt#10",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "91361097a7519229a6ecb0e5a781bf49cd479649c2938b71b66537f33cf3f7ea",
+    "token_index": 12,
+    "expected_form": "ⲉϩⲉ",
+    "expected_lemma": "ⲉϩⲉ",
+    "scope": [
+      "C771",
+      "C772"
+    ],
+    "accepted": [
+      "C771"
+    ],
+    "source": "sahidic.ot/18_Job_24.tt#3",
+    "rationale": "Female cattle context: cows/kine with calves, or direct feminine article. English ox in Job24 is checked against the source feminine article.",
+    "reference": "Source Coptic feminine cattle context; cow/ox lexical contrast",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d6ef6ef396cc1bdebf20dcd2832d192cf77a6345d5b7d5affc95b90d8642d0b6",
+    "token_index": 3,
+    "expected_form": "ⲥⲟⲛ",
+    "expected_lemma": "ⲥⲟⲛ",
+    "scope": [
+      "C3583",
+      "C3584"
+    ],
+    "accepted": [
+      "C3583"
+    ],
+    "source": "sahidic.ot/18_Job_30.tt#26",
+    "rationale": "Explicit kinship or general non-title brother construction; retain the monastic-title entry separately.",
+    "reference": "Source Coptic and English kinship context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "35a1b4e2da3fcdc2fbc33f261a4d56d623839f809f099e181f09c80c966d67b0",
+    "token_index": 13,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_0103.tt#16",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "77ed7510f333ea603d7e4fe3bfdd95cc1cf9fba05011cd3e6e30319f01d424fd",
+    "token_index": 21,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_028.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "696dfbd7757e5c0222b39213ce6262aa8829510a72bf41d90faf798575f0ca9f",
+    "token_index": 7,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_028.tt#6",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "bc63b7c1c815b7f9213c4754b3b01d0181cbd1077003102880948fa03a8794d3",
+    "token_index": 24,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_036.tt#35",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "e1e5b18cb2116da48c77eb7572051f070587ec8875e5a32d07241b1a7976e9bc",
+    "token_index": 19,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_071.tt#16",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "6604662facfe98dcdf4489872afc5a5f165d1daa909fd57ee9a5dd4c38b77e8e",
+    "token_index": 24,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/19_Psalms_091.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "b893623c27bc72d3f936e371112fdcff995c6839ea3fce1e56c54aa985d25f51",
+    "token_index": 18,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_03.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0dd2557dd61777aa4b7fe14d097911d6c8de0a5842865535c6b456237255368c",
+    "token_index": 5,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_04.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "0dd2557dd61777aa4b7fe14d097911d6c8de0a5842865535c6b456237255368c",
+    "token_index": 13,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_04.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "dbe07c57674ac4f71136dfc6ce8fcff6e507691db30e239facf98c627eecb7d6",
+    "token_index": 40,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_04.tt#11",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "dfe6ec9fb145e35e949b44d60fbd0f0827c367a5ad089fdf6a526a2767f85df1",
+    "token_index": 18,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_04.tt#14",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "4c25e0a11d55df23ae5cbbc3844891ec1412fabbe7b11b421d7917e6fb27ecf0",
+    "token_index": 25,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_04.tt#15",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "af3329c2ce03ef89efbbed119ef55ead6a556b95ea2576c5582e76f32f9e1f82",
+    "token_index": 27,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_05.tt#15",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "af3329c2ce03ef89efbbed119ef55ead6a556b95ea2576c5582e76f32f9e1f82",
+    "token_index": 39,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/22_Song_of_Solomon_05.tt#15",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "22a0024905dc8ee4ff6d10dd17b74933cbc20832ab83cbc3f990b31c482561fc",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_02.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "8fe7e96bbcc4e20aae81c19e7e72dac635cfbb8b618ddaf17e4414a450027f75",
+    "token_index": 7,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_10.tt#34",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "26a7750845dc0665aca9253b437fea2132a218f003e073e3056fd3548ef298bf",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_14.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "26a7750845dc0665aca9253b437fea2132a218f003e073e3056fd3548ef298bf",
+    "token_index": 16,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_14.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "f9fa128382ce7456fe963765b68a733ae1ed33e7c5009e8d6d9512cac231ef71",
+    "token_index": 8,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_29.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "25a6d8fb9a8020c08edc2622fbdeb87fc35d1fdc3265c5e77b49c849bb4d5c53",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_33.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d79eb422b1edbbcdc030187dd0485b14f3c651ca039f3ed07b22b787c3732286",
+    "token_index": 23,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_35.tt#2",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "a28050b82b054dda479bcb5c400af84b78691dc398aed9d2001dd3f0f13fd321",
+    "token_index": 38,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_37.tt#24",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "d9d9b63961a381a5e095f5d70b0eb73c28a8e33d6bbab0806a64eeb3a3672c9e",
+    "token_index": 2,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_40.tt#16",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "c2b0937babfc36f3b8028b232c954bd0662bd4f000eb22dfd0f2832923d4ba40",
+    "token_index": 5,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/23_Isaiah_60.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "adc2680deee8fc0c954c9b3731a9d87e62f0624479c458a5272fa084178835b7",
+    "token_index": 4,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/24_Jeremiah_22.tt#20",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "5a2e3cf48710c867395780fef22d86777a5e8500742505255f3ac847132fd515",
+    "token_index": 28,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/26_Ezekiel_27.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "ff564d340e195aee6bac3a504eb4aa8c89b558492183f13bc34a68a737564734",
+    "token_index": 34,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/28_Hosea_14.tt#3",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "65efa5f210f2e3d0cb53c6ab22ad2cd15dd6f91a4783083019eb0d681096a73d",
+    "token_index": 29,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/28_Hosea_14.tt#4",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2559a224bc6ee03d2986226c9b3bb0688bc584f33bcdab6e203d0b2b81356f5f",
+    "token_index": 44,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/28_Hosea_14.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "c18fbab9220b53ddd126d49698a11790c097dc9cfb32f4e97ef2118e924f1966",
+    "token_index": 34,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/34_Nahum_01.tt#4",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "2350ecc4d87bc12972c5b94a211edb9dc29030b615a8075d74bf74c134434577",
+    "token_index": 45,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/68_Judith_01.tt#7",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "02748e37dea2ea5c48eee89bbe3d91035be3c0fa55f6ea281a94806fdfd989c1",
+    "token_index": 12,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/71_Sirach_24.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "70374cd60bece55ab943d4121892e869eba75840faef4a7684107ca651e8deeb",
+    "token_index": 56,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "sahidic.ot/71_Sirach_50.tt#12",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "98a75b6f89b493a3bf8b0cd4b31c421b8a8da63b3346cee23cc9f8c6d1c0ff63",
+    "token_index": 1,
+    "expected_form": "ϩⲱⲱⲥ",
+    "expected_lemma": "ϩⲱⲱⲥ",
+    "scope": [
+      "C6850"
+    ],
+    "accepted": [],
+    "source": "sahidica.nt/41_Mark_10.tt#12",
+    "rationale": "Feminine emphatic pronoun follows independent she and modifies the predicate; no nominal thread referent.",
+    "reference": "Crum 2282.txt: thread/cord contrasted with emphatic pronoun construction",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "81c63f53999d98c646b4029c8de3edf894f74387e7591ded7463859a74deed50",
+    "token_index": 25,
+    "expected_form": "ϩⲓⲏⲩ",
+    "expected_lemma": "ϩⲓⲏⲩ",
+    "scope": [
+      "C6391",
+      "C6392",
+      "C6394"
+    ],
+    "accepted": [
+      "C6392"
+    ],
+    "source": "sahidica.nt/44_Acts_of_the_Apostles_27.tt#40",
+    "rationale": "Steering implement in ship/steering metaphor; Sahidic masculine rudder entry. Preserve the feminine sibling separately.",
+    "reference": "Crum 2109.txt, 645b; James 3:4; Acts 27:40; PS354 ship serpents",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "sahidic",
+    "text_sha256": "97393afad0fb869e9dce12263d9c79084b821f842018cefdb1c43089f4b29ecf",
+    "token_index": 29,
+    "expected_form": "ϩⲓⲏ",
+    "expected_lemma": "ϩⲓⲏ",
+    "scope": [
+      "C6391",
+      "C6392",
+      "C6394"
+    ],
+    "accepted": [
+      "C6392"
+    ],
+    "source": "sahidica.nt/59_James_03.tt#4",
+    "rationale": "Steering implement in ship/steering metaphor; Sahidic masculine rudder entry. Preserve the feminine sibling separately.",
+    "reference": "Crum 2109.txt, 645b; James 3:4; Acts 27:40; PS354 ship serpents",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "f6115719fc1d89f49a75a9dee32c15279ee2ddde0885af392c88843127cd387d",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "bohairic-habakkuk/bohairic.habakkuk_TT/bohairic.Habakkuk_02.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "f6115719fc1d89f49a75a9dee32c15279ee2ddde0885af392c88843127cd387d",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "bohairic-treebank/bohairic.treebank_TT/bohairic.Habakkuk_02.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "4a5ec091a187ef4d12a09f4deac82ce38ab485c9d2fcc2be18af81cbf2750335",
+    "token_index": 19,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/19_Psalmi_028.tt#6",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "1ca0395d50abdd3cd15e0ef7956abbde2e16884e2e70e54209fdc8e92c1a0c0f",
+    "token_index": 25,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/19_Psalmi_103.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "ff6a1de1e11ebec2c9e91bd99c3995d3a2e583268ce3b61bc03ffdf88978b79f",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_02.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "fedb9db84504716e054305975ec7f623cc1d9986adda54e3309c8de26b5a97be",
+    "token_index": 10,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_10.tt#34",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "c6d62f1d908f5cbc9d84303724a1cf83e9e370bf4ac79a8148f728080dbee4f4",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_14.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "9b7cdfa3e58fb7706258ab0f9cd6bfab253f9118c3e92abeff26e83b45712d62",
+    "token_index": 9,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_29.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "12cda63dee2040cf299ae15bc29918d021f4e842a90dc91651412181a06dcc9d",
+    "token_index": 12,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_33.tt#9",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "9f2d32c1797d5d60615abd4da9ade9c301f3125624f4ec618063ced444a48ab7",
+    "token_index": 17,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_35.tt#2",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "a4862b7c112584c5863838dd75f89fa49e3dd0695424b1cebbd6ec4ead8df21f",
+    "token_index": 40,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_37.tt#24",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "125477a59884aa6edb5bfc555cc63f405576a08af268187f9f4076ec97deb903",
+    "token_index": 1,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_40.tt#16",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "a5998faf7654e26c91f891aae8c56c2752c866d68f3eb93f6076e46ed822d4fb",
+    "token_index": 4,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/23_Isaias_60.tt#13",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "1fd44ea83e6f5444f205a19f5dd4d713b3891ca8d981d6f79a892f33f6e69c7b",
+    "token_index": 17,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/24_Ieremias_18.tt#14",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "d4244835815c36b010596a68065b4c2fc49f8fe6143e0d82d9744b89767a4dc9",
+    "token_index": 28,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/24_Ieremias_22.tt#6",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "65dcd183c5c0ecddbdb235bb24ffc6e2f3adaf686b2be4ad044ea49584fa79e5",
+    "token_index": 5,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/24_Ieremias_22.tt#20",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "97c6d24479053c8b32231d1ce8b18108ef7a6cb16765113d075b805c8f7dedc6",
+    "token_index": 4,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/24_Ieremias_22.tt#23",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "fdf61760027ed423eda9e928311dbceb89a57231656a726dd5cbc1243e3deac1",
+    "token_index": 25,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/26_Ezechiel_27.tt#5",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "032725b1dea181db2238be340a77d4428dade23ce96ad2a737499f8404a1c1cb",
+    "token_index": 8,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/26_Ezechiel_31.tt#3",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "bd79e8d8ab52d9a39724cadfc8e8b8774182c64e8e8bdf71f16beb3000acd37f",
+    "token_index": 48,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/26_Ezechiel_31.tt#15",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "95e92e37515400261c7f6f457944958b585489cc3541ac19e130a497b5a5dd2e",
+    "token_index": 63,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/26_Ezechiel_31.tt#16",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "cd7bb6cd5580cc7b5845bce79750321760564c8397d96dadc61987f3a98eec13",
+    "token_index": 34,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/28_Osee_14.tt#6",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "4e04da18dc2d8233ebba0e69359cefb72639d6aefa4aee42df674510b273edcb",
+    "token_index": 31,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/28_Osee_14.tt#7",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "271972560c392fd111dc039cb7b20b94667caa00e29e7e9304c5e93b6d27758a",
+    "token_index": 40,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/28_Osee_14.tt#8",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "e531bb644856b66811e57a01c59aaef787f16bbde19a6c0a0af294cb8b24c755",
+    "token_index": 34,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/34_Nahum_01.tt#4",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "17740719fe8df505e4afb949a07bc8ce67390b42d3af5548985c8c570767e2a9",
+    "token_index": 6,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/35_Habacuc_02.tt#17",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "e5c85481db1141d817be2f01534da4ad5a44270361fe36cee879c8f523cc4d98",
+    "token_index": 30,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/38_Zacharias_10.tt#10",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  },
+  {
+    "dialect": "bohairic",
+    "text_sha256": "b50e516d773f5e44ebf5eb56d9b42180272f02283864fa451b2df51fd0a55063",
+    "token_index": 8,
+    "expected_form": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "expected_lemma": "ⲗⲓⲃⲁⲛⲟⲥ",
+    "scope": [
+      "C9628"
+    ],
+    "accepted": [],
+    "source": "archive:bohairic.ot/38_Zacharias_11.tt#1",
+    "rationale": "The translated named location is Lebanon/Libanus, not a commodity token. Shared native NOUN tags alone do not resolve this homograph.",
+    "reference": "Source Coptic clause and English proper-name context",
+    "review_method": "assistant_context_reading",
+    "expert_verified": false,
+    "date": "2026-12-04"
+  }
+]

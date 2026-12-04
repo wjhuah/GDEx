@@ -1,0 +1,174 @@
+{
+  "minimum_margin": 0.1,
+  "pairs": [
+    {
+      "entries": [
+        "C992",
+        "C998"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C993",
+        "C998"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C4324",
+        "C4327"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C4325",
+        "C4328"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C5676",
+        "C5679"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C2584",
+        "C2589"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C4020",
+        "C4050"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C4022",
+        "C4051"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C5258",
+        "C5263"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C1786",
+        "C1789"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6869",
+        "C6884"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6869",
+        "C6887"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6884",
+        "C6887"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C3038",
+        "C3055"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C3038",
+        "C3054"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C3055",
+        "C3054"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C7075",
+        "C7078"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C7097",
+        "C7098"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C7091",
+        "C7097"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C7091",
+        "C7098"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C3263",
+        "C3275"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6847",
+        "C6849"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6848",
+        "C6850"
+      ],
+      "relation": "distinct_lexical_senses"
+    },
+    {
+      "entries": [
+        "C6769",
+        "C6775"
+      ],
+      "relation": "distinct_lexical_senses"
+    }
+  ],
+  "policy": "Compare only explicitly listed contrasts at one shared TT token. Gender variants, titles and broader/narrower readings remain compatible. Close margins preserve both candidates for review."
+}
