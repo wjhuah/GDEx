@@ -13,7 +13,19 @@ three = get_set("C998", "sahidic", size=3)
 ```sh
 python3 examples.py C998 --dialect sahidic
 python3 examples.py C998 --dialect sahidic --top 3
+python3 examples.py ⲁⲗⲟⲩ --top 3
 ```
+
+Lemma/form queries are case-insensitive. If several entries match, the terminal lists their TLA IDs, meanings, gender and available recommendations, then accepts a TLA ID or option number. Use `--entry C49` to choose directly or `--list` to list entries. Piped/non-interactive queries return the entry options without prompting. Matches use whole lemmas or dialect-attested forms.
+
+```python
+from examples import find_entries, get_table
+
+options = find_entries("ⲁⲗⲟⲩ", "sahidic")
+rows = get_table("C49", "sahidic")
+```
+
+Unique lemma/form matches also work with `get_table`, `get_examples` and `get_set`. Ambiguous calls raise `AmbiguousEntryError`, whose `entries` attribute contains the options; choose a TLA ID explicitly.
 
 `get_table` returns all retained candidates, including model rejections and pending cases. Rows contain Coptic, English, TT tokens, dependencies, source, target token IDs and precomputed inclusion/ranking scores. `classifier_accepted` applies the 0.5 RF threshold; `eligible` also applies alignment, context and duplicate checks. Pending cases retain their scores and reasons.
 

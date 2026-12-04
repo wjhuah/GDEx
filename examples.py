@@ -1,6 +1,19 @@
 import argparse
 import json
+import re
+import sys
+import unicodedata
 from pathlib import Path
+
+
+def query_key(value):
+    return ' '.join(unicodedata.normalize('NFKC', value).casefold().split()).rstrip('-⸗† ')
+
+
+class AmbiguousEntryError(ValueError):
+    def __init__(self, query, entries):
+        self.entries = entries
+        super().__init__('Choose a TLA ID for ' + query + ': ' + ', '.join(e['tla'] for e in entries))
 
 
 class ExampleCatalog:
@@ -9,7 +22,46 @@ class ExampleCatalog:
         self.index = json.loads((self.folder / 'index.json').read_text(encoding='utf-8'))
 
     def entry(self, tla):
-        return self.index['entries'][tla.strip().upper()]
+        return self.index['entries'][query_key(tla).upper()]
+
+    def find_entries(self, query, dialect='sahidic'):
+        if dialect not in self.index['dialects']:
+            raise ValueError('Unknown dialect: ' + dialect)
+        wanted = query_key(query)
+        codes = set(self.index['dialects'][dialect]['codes'])
+        matches = []
+        direct = bool(re.fullmatch(r'c\d+', wanted))
+        for tla, entry in self.index['entries'].items():
+            group = entry['dialects'][dialect]
+            if direct:
+                if tla.casefold() != wanted:
+                    continue
+                matched = []
+            else:
+                if group['dictionary_dialect_scope'] != 'attested':
+                    continue
+                matched = [form for form in entry['forms']
+                           if query_key(form) == wanted
+                           and (not entry.get('form_dialects', {}).get(form)
+                                or codes.intersection(entry['form_dialects'][form]))]
+                if query_key(entry['lemma']) != wanted and not matched:
+                    continue
+            matches.append(dict(tla=tla, lemma=entry['lemma'], meaning=entry['gloss'],
+                                pos=entry['pos'], genders=entry.get('genders', []),
+                                matching_forms=matched, dialect=dialect,
+                                candidate_count=group['basic_candidates'],
+                                recommendation_count=len(group['rf_recommended_indices'])))
+        return sorted(matches, key=lambda entry: int(entry['tla'][1:]))
+
+    def resolve(self, query, dialect='sahidic'):
+        if re.fullmatch(r'c\d+', query_key(query)):
+            return self.entry(query)['tla']
+        entries = self.find_entries(query, dialect)
+        if not entries:
+            raise KeyError('No matching lemma or form: ' + query)
+        if len(entries) > 1:
+            raise AmbiguousEntryError(query, entries)
+        return entries[0]['tla']
 
     def _read(self, location):
         with (self.folder / location['file']).open('rb') as handle:
@@ -45,22 +97,28 @@ class ExampleCatalog:
                 handle.close()
 
     def get_table(self, tla, dialect='sahidic'):
-        return list(self._rows(tla, dialect))
+        return list(self._rows(self.resolve(tla, dialect), dialect))
 
     def get_examples(self, tla, dialect='sahidic', limit=10):
         if not 0 <= limit <= 10:
             raise ValueError('Limit must lie between zero and ten')
+        tla = self.resolve(tla, dialect)
         indices = self.entry(tla)['dialects'][dialect]['rf_recommended_indices'][:limit]
         return list(self._rows(tla, dialect, indices))
 
     def get_set(self, tla, dialect='sahidic', size=3):
         if size not in (3, 5):
             raise ValueError('Set size must be three or five')
+        tla = self.resolve(tla, dialect)
         group = self.entry(tla)['dialects'][dialect]
         if 'example_sets' not in group:
             raise LookupError('Set selection is unavailable for this dialect')
         indices = group['example_sets']['three' if size == 3 else 'five']
         return list(self._rows(tla, dialect, indices))
+
+
+def find_entries(query, dialect='sahidic'):
+    return ExampleCatalog().find_entries(query, dialect)
 
 
 def get_table(tla, dialect='sahidic'):
@@ -77,13 +135,48 @@ def get_set(tla, dialect='sahidic', size=3):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('tla')
-    parser.add_argument('--dialect', default='sahidic', choices=['sahidic', 'bohairic'])
+    parser.add_argument('query', help='TLA ID, lemma or exact dictionary form')
+    parser.add_argument('--dialect', default='sahidic')
+    parser.add_argument('--entry', help='Choose a matching TLA ID')
+    parser.add_argument('--list', action='store_true', help='List matching entries without loading examples')
     parser.add_argument('--top', type=int)
     parser.add_argument('--set-size', type=int, choices=[3, 5])
     args = parser.parse_args()
     catalog = ExampleCatalog()
-    rows = catalog.get_set(args.tla, args.dialect, args.set_size) if args.set_size else catalog.get_examples(args.tla, args.dialect, args.top) if args.top is not None else catalog.get_table(args.tla, args.dialect)
+    try:
+        entries = catalog.find_entries(args.query, args.dialect)
+        if not entries:
+            parser.error('No matching lemma or form: ' + args.query)
+        if args.list or (len(entries) > 1 and not args.entry and not sys.stdin.isatty()):
+            print(json.dumps(entries, ensure_ascii=False, indent=2))
+            return
+        if args.entry:
+            tla = args.entry.strip().upper()
+            if tla not in {e['tla'] for e in entries}:
+                parser.error('--entry must be one of the matching TLA IDs')
+        elif len(entries) == 1:
+            tla = entries[0]['tla']
+        else:
+            for number, entry in enumerate(entries, 1):
+                gender = ','.join(entry['genders']) or 'unspecified'
+                print(f"{number}. {entry['tla']} | {entry['lemma']} | {entry['pos']} | {gender} | {entry['meaning']} | {entry['recommendation_count']} recommendations", file=sys.stderr)
+            while True:
+                try:
+                    answer = input('TLA ID or option number (Enter to stop): ').strip()
+                except EOFError:
+                    return
+                if not answer:
+                    return
+                if answer.isdigit() and 1 <= int(answer) <= len(entries):
+                    tla = entries[int(answer) - 1]['tla']
+                    break
+                if answer.upper() in {e['tla'] for e in entries}:
+                    tla = answer.upper()
+                    break
+                print('Choose one of the listed TLA IDs or numbers.', file=sys.stderr)
+        rows = catalog.get_set(tla, args.dialect, args.set_size) if args.set_size else catalog.get_examples(tla, args.dialect, args.top) if args.top is not None else catalog.get_table(tla, args.dialect)
+    except (KeyError, ValueError, LookupError) as error:
+        parser.error(str(error))
     print(json.dumps(rows, ensure_ascii=False, indent=2))
 
 
