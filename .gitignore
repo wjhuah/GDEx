@@ -2,3 +2,16 @@ __pycache__/
 *.py[cod]
 .venv/
 .DS_Store
+/reports/
+/outputs/
+/log/
+/try_examples.py
+/target_reviews.json
+/corpora/entries-000.jsonl
+/corpora/entries-001.jsonl
+/corpora/entries-002.jsonl
+/corpora/entries-003.jsonl
+/corpora/entries-004.jsonl
+/corpora/scores-000.jsonl
+/corpora/scores-001.jsonl
+/corpora/scores-002.jsonl

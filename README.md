@@ -1,55 +1,32 @@
 # GDEx
 
-Coptic dictionary examples by TLA ID and dialect. Python 3; no server or runtime dependencies.
-
-On a new computer, install Python 3 and Git, then run:
+Get Coptic examples by TLA ID or word form. Python 3, no extra install for lookup.
 
 ```sh
 git clone --depth 1 https://github.com/wjhuah/GDEx.git
 cd GDEx
 python3 examples.py C998
+python3 examples.py ⲁⲗⲟⲩ
 ```
 
-On Windows, use `py` in place of `python3`. For an existing clone, run `git pull` inside `GDEx` to update.
+Word search ignores case. For several meanings, choose a TLA ID from the list.
+On Windows, use `py` instead of `python3`. To update an existing copy: `git pull`.
 
 ```python
 from examples import get_table, get_examples, get_set
 
 rows = get_table("C998", "sahidic")
-top10 = get_examples("C998", "sahidic")
+ten = get_examples("C998", "sahidic")
 three = get_set("C998", "sahidic", size=3)
+five = get_set("C998", "sahidic", size=5)
 ```
 
-```sh
-python3 examples.py C998 --dialect sahidic
-python3 examples.py C998 --all --json
-python3 examples.py C998 --dialect sahidic --top 3
-python3 examples.py ⲁⲗⲟⲩ --top 3
-```
+Keep `index.json` and `corpora/` beside `examples.py`. For website integration, these two contain the data and saved scores/sets. `get_table` also includes rejected and pending candidates. Use `--json` only when full TT token records are needed.
 
-Lemma/form queries are case-insensitive. If several entries match, the terminal lists their TLA IDs, meanings, gender and available recommendations, then accepts a TLA ID or option number. Use `--entry C49` to choose directly or `--list` to list entries. Piped/non-interactive queries list the entry options without prompting. Matches use whole lemmas or dialect-attested forms.
+Current steps: RF inclusion → RF ranking → choose 3 or 5 examples. Each RF has 200 trees for Sahidic, 100 for Bohairic. Sahidic set selection uses BOW + dependency, TF-IDF and PCA (73 + 27 dimensions, weights 0.25/0.75). Target positions have equal weight; each sentence's bag has total weight 1. Coverage checks how well the selected examples represent the candidate pool.
 
-```python
-from examples import find_entries, get_table
+Current γ = 0.2 for word-form coverage; β = 1 for the `β / length` bonus. Prefer at most 20 whitespace groups; keep longer ones when short examples are too few. Same chapter is allowed. The new sets are shorter; expert review will check the quality/diversity tradeoff.
 
-options = find_entries("ⲁⲗⲟⲩ", "sahidic")
-rows = get_table("C49", "sahidic")
-```
+Optional training tools: `pip install -r requirements-training.txt`.
 
-Unique lemma/form matches also work with `get_table`, `get_examples` and `get_set`. Ambiguous calls raise `AmbiguousEntryError`, whose `entries` attribute contains the options; choose a TLA ID explicitly.
-
-The terminal shows the PCA-selected Sahidic set of three as readable Coptic, English and source text by default; other dialects use the first three RF recommendations. Use `--top 3` for RF ranking order, `--scores` for scores, `--json` for full records including TT tokens, or `--all` for every retained candidate.
-
-`get_table` returns all retained candidates, including model rejections and pending cases. Rows contain Coptic, English, TT tokens, dependencies, source, target token IDs and precomputed inclusion/ranking scores. `classifier_accepted` applies the 0.5 RF threshold; `eligible` also applies alignment, context and duplicate checks. Pending cases retain their scores and reasons.
-
-`index.json` and `corpora/` must stay beside `examples.py`. Data shards support direct byte-offset reads and stay below 25 MB. The two dialects have separate candidate groups. Sahidic has precomputed three/five-example sets.
-
-Set selection uses separate TF-IDF and centered PCA projections: 73 lexical dimensions and 27 dependency dimensions, weighted 0.25/0.75. Inclusion and ranking forests are unchanged. To read a complementary set of three:
-
-```sh
-python3 examples.py C998 --set-size 3
-```
-
-Inclusion: Random Forest classification. Ranking: Random Forest regression. Each stage uses 14 features, 200 trees for Sahidic and 100 for Bohairic. `modeling.py` contains optional fitting and set-selection utilities (`pip install -r requirements-training.txt`). Shared spelling alone triggers no winner-takes-all exclusion: `sense_contrasts.json` lists explicit contrasts; close cases remain pending. Source alignment fixes and native tags remain traceable.
-
-Sources: [Coptic Scriptorium](https://github.com/CopticScriptorium/corpora), [KELLIA](https://github.com/KELLIA/dictionary), and Crum citations. Dictionary data: CC BY-SA 4.0; corpus licenses are stored per sentence. Corrected English alignments use the public-domain Brenton translation. Code: Apache 2.0.
+Sources: [Coptic Scriptorium](https://github.com/CopticScriptorium/corpora), [KELLIA](https://github.com/KELLIA/dictionary), Crum. Code: Apache 2.0. Dictionary: CC BY-SA 4.0. Corpus licenses stay with the records.

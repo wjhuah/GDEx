@@ -1,0 +1,321 @@
+[
+  {
+    "id": "pseudo-ephrem/pseudo.ephrem_TT/psephrem.asceticon.01.tt#49",
+    "pair_sha256": "dd85e8f9487f166c75a3571635e1b95211a4b40c608f8a39eaaf2d2914cd3474",
+    "tla": "C615",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "We have come to be in subjection.",
+    "reason": "Translation continues into the next Coptic segment; the remainder belongs to segment 50."
+  },
+  {
+    "id": "pseudo-celestinus/pseudo.celestinus_TT/pscelestinus.encomium.03.tt#228",
+    "pair_sha256": "d3a68327bb7b8e3da84e97bef5c119715e3dedf2fca8064119f249c154f220fa",
+    "tla": "C615",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "And they found that it was very bad indeed.",
+    "reason": "Remove editorial parenthetical context absent from this Coptic segment."
+  },
+  {
+    "id": "sahidic.ot/20_Proverbs_07.tt#3",
+    "pair_sha256": "60d97dedc658b249ffb53cc9a510cf76e34bda580e2354106b5018486447bab3",
+    "tla": "C6869",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "And write them on the table of thine heart.",
+    "reason": "The preceding binding-on-fingers clause is absent from this Coptic segment."
+  },
+  {
+    "id": "sahidic.ot/19_Psalms_0125.tt#5",
+    "pair_sha256": "695e788b64f2ac442be894efba435b9e9bc43f5cf644b4e6f834341548f3fd0f",
+    "tla": "C7075",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "They that sow in tears shall reap in joy. They went on their way weeping, carrying their loads.",
+    "reason": "Include the following Coptic going/weeping/carrying clause present in this source span; supplied translation retained as a local review."
+  },
+  {
+    "id": "sahidic.ot/11_I_Kings_17.tt#1",
+    "pair_sha256": "42f550a16c936561f02b2256286cca67c1372e7e2b22cd4a84036fd50899f870",
+    "tla": "C737",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "The brook of Chorrath is before Jordan.",
+    "reason": "Only the brook-location clause is present; preceding narrative absent from the Coptic span."
+  },
+  {
+    "id": "sahidic.ot/18_Job_19.tt#24",
+    "pair_sha256": "bdca81a54b206acd9f717192c72862a58d3e9ef7102a067b9e26a3590f701455",
+    "tla": "C6668",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "Or graven in the rocks!",
+    "reason": "Only the rock-engraving clause is present in this Coptic span."
+  },
+  {
+    "id": "sahidic.ot/07_Judges_07.tt#11",
+    "pair_sha256": "87e96f7299da1014bc62ee2e749573851c046e12eb05f73dc4ce1a0c47566c90",
+    "tla": "C8880",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "And his neighbour answered and said, This is none other than the sword of Gedeon, son of Joas …",
+    "reason": "Truncated Coptic excerpt; retain only corresponding English clauses and an explicit ellipsis."
+  },
+  {
+    "id": "sahidic.ot/18_Job_11.tt#2",
+    "pair_sha256": "32a7963f66b7f337a6e5cd5136aeccebb93d6287638a5e86fea7c6df4fab04ed",
+    "tla": "C6221",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "He that speaks much, should also hear on the other side: or does the fluent speaker think himself to be righteous?",
+    "reason": "Remove the unrelated woman/offspring clause absent from this Coptic span."
+  },
+  {
+    "id": "pseudo-chrysostom/pseudo.chrysostom_TT/canaanite.tt#136",
+    "pair_sha256": "b05c53e1e4cffae7da22896da16bf1ce9dec477dd9191c8a4132fc9a63aee176",
+    "tla": "C10702",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "And again, Lazarus didst Thou call when he had been in the tomb four days.",
+    "reason": "Remove editorial parenthesis describing an event absent from this Coptic span."
+  },
+  {
+    "id": "sahidica.nt/45_Romans_03.tt#13",
+    "pair_sha256": "04c649f93fde5b2542057ddf5f895f72644e2836b98f96cbd5f7f0b8f2e606c5",
+    "tla": "C10702",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "Their throat is an open tomb. With their tongues they have used deceit. The poison of asps is under their lips.",
+    "reason": "Supply the final snake-poison/lips clause present in the Coptic; local bilingual translation review."
+  },
+  {
+    "id": "sahidic.ot/20_Proverbs_12.tt#4",
+    "pair_sha256": "927ac7795973271eab72d933b2c5b2a157e6f3b4409827f0d5cdb18f9f9d4892",
+    "tla": "C6527",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "A virtuous woman is a crown to her husband; as a worm in wood and a moth in a garment, so a bad woman will destroy her husband.",
+    "reason": "English omits the explicit moth-in-a-garment comparison present in the Coptic; local bilingual translation review."
+  },
+  {
+    "id": "sahidic.ot/20_Proverbs_04.tt#6",
+    "pair_sha256": "7cb33e55d43fbbb7a57a0f1a436c9e22f00c1b34b0633f4ed478ff6ef9d4928f",
+    "tla": "C1785",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "token_changes": {
+      "u110": {
+        "pos": "VERB",
+        "xpos": "V",
+        "lemma": "ⲙⲉ"
+      }
+    },
+    "reason": "Imperative love it, followed by object suffix and result clause; noun analysis conflicts with the clause."
+  },
+  {
+    "id": "sahidica.nt/43_John_14.tt#15",
+    "pair_sha256": "b866f624138e8eca566c185ccbc122777015662aa801934ae877f38a0f64dec8",
+    "tla": "C1785",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "token_changes": {
+      "u415": {
+        "pos": "VERB",
+        "xpos": "V",
+        "lemma": "ⲙⲉ"
+      }
+    },
+    "reason": "Conditional you love me; verbal predicate before object suffix, not a noun."
+  },
+  {
+    "id": "sahidica.nt/40_Matthew_14.tt#30",
+    "pair_sha256": "39522452080fc7b90cb06e7fdb7452b848dbcee8c77700262c851028a3c4355e",
+    "tla": "C5476",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "token_changes": {
+      "u882": {
+        "pos": "VERB",
+        "xpos": "V",
+        "lemma": "ⲱⲙⲥ"
+      }
+    },
+    "reason": "Infinitival complement of begin, to sink; verbal use."
+  },
+  {
+    "id": "sahidic.ot/71_Sirach_36.tt#9",
+    "pair_sha256": "6d0f0a848d567cd4956024843819221c188b1c94e85d805daa5446d9a56b1073",
+    "tla": "C1058",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Source span begins with an unanalysed fragment and the English describes different actions; full source recovery pending."
+  },
+  {
+    "id": "sahidic.ot/01_Genesis_41.tt#27",
+    "pair_sha256": "d6f3b84c6c5952a659d5dd7bc7039ee6c197165480791b94001cf26951aabd21",
+    "tla": "C240",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Coptic contains only and let; the remainder of the verse is absent locally, not in the adjacent record."
+  },
+  {
+    "id": "sahidic.ot/12_II_Kings_07.tt#1",
+    "pair_sha256": "e079182fe7e342eb818edf2e9559b14f897a043bceebfecce43bf4b25534274f",
+    "tla": "C7055",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Coptic breaks inside the final saying clause; the remainder of the verse is absent locally."
+  },
+  {
+    "id": "sahidic.ot/06_Joshua_19.tt#42",
+    "pair_sha256": "58e3157549267c3be6f686cecec96450cca50ac2bc98f9729dbc2750f7df7b6f",
+    "tla": "C3262",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Town-name list; isolated s is damaged place-name material, not a feminine pronoun."
+  },
+  {
+    "id": "sahidic.ot/28_Hosea_02.tt#5",
+    "pair_sha256": "1c9c91f6992e4e6404d2c936e7e6722825cda0f5c030cb5528f88f24cf1d954a",
+    "tla": "C11278",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Coptic ends in an unfinished I-to-her-and clause; the translated verbs are absent locally."
+  },
+  {
+    "id": "martyrdom-victor/martyrdom.victor_TT/martyrdom.victor.05.tt#50",
+    "pair_sha256": "d1291acb537f7243f0f93a23358e6314645954950eb4dbe562b90482b0c8298b",
+    "tla": "C681",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "The alleged relative converter belongs to an opaque making-enemy construction; token/lemma analysis requires reconstruction."
+  },
+  {
+    "id": "sahidica.nt/47_2_Corinthians_02.tt#12",
+    "pair_sha256": "586d4f52320f483fb65d80d671104f34c8cab02b0e6f72bc99ac3971eceb3ba4",
+    "tla": "C5057",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Open door: ouon is the stative of open, not the indefinite pronoun."
+  },
+  {
+    "id": "john-constantinople/john.constantinople_TT/penitence.01.tt#375",
+    "pair_sha256": "42d87bcd4d1500d6a908464506fa3671f2399c90ab404c0f84a6779033c8899a",
+    "tla": "C5057",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "The question what will you say has an opaque ouon analysis; indefinite-pronoun alignment is unsupported."
+  },
+  {
+    "id": "martyrdom-victor/martyrdom.victor_TT/martyrdom.victor.07.tt#1",
+    "pair_sha256": "a1f7355457289e3b09c02fd22a2f5a90970aaeaf59f0a46c4fa3e9667a5e367f",
+    "tla": "C2033",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "The translation renders mous as sinews while this entry is strap/band; lexical sense requires further source adjudication."
+  },
+  {
+    "id": "sahidica.nt/40_Matthew_18.tt#15",
+    "pair_sha256": "39c5f5ced1808aa4cb1e7e95eb8a00e7503dafc9763b6ac88fa33067a5d3d545",
+    "tla": "C7089",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Target is the verb take (lemma ϫⲓ) in take one or two with you; it is unrelated to say/sing ϫⲱ. Apply canonical-lemma protection to this homograph family."
+  },
+  {
+    "id": "sahidica.nt/44_Acts_of_the_Apostles_19.tt#2",
+    "pair_sha256": "ca60c4f61ef07cc6f7916097e400f4f6a12fd27dffd92aba0d528b6623378009",
+    "tla": "C5057",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "He said to them, 'Did you receive the Holy Spirit when you believed?' They said to him, 'We have not even heard that anyone receives the Holy Spirit.'",
+    "token_changes": {
+      "u63": {
+        "pos": "PRON",
+        "xpos": "PINT",
+        "lemma": "ⲟⲩⲟⲛ"
+      }
+    },
+    "reason": "Indefinite subject of habitual receive in the Coptic; retain native noun tag in provenance and align English to the Coptic reading."
+  },
+  {
+    "tla": "C5057",
+    "id": "sahidic.ot/02_Exodus_16.tt#25",
+    "pair_sha256": "b1ddd311aa50b8842b66466189b5c6c466a35e2b0324b90a667a79ca6a271fd6",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "token_changes": {
+      "u971": {
+        "pos": "PRON",
+        "xpos": "PINT",
+        "lemma": "ⲟⲩⲟⲛ"
+      }
+    },
+    "reason": "Object found none; indefinite pronoun, preserving the native noun analysis."
+  },
+  {
+    "tla": "C7089",
+    "id": "sahidica.nt/42_Luke_11.tt#2",
+    "pair_sha256": "fd28c28e902eb8f01c8ca7da70059d1891fe88cfc85952423f334c09ed8c70aa",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "He said to them, 'When you pray, say, Our Father in heaven, may your name be kept holy. May your Kingdom come. May your will be done.'",
+    "reason": "The on-earth/as-in-heaven clause in the English is absent from this Coptic source span."
+  },
+  {
+    "tla": "C681",
+    "id": "life-pisentius/life.pisentius_TT/life.pisentius.02.tt#174",
+    "pair_sha256": "b03e38db9d51dd4d32f7c3f490e4156f1b3144bc2f55ecfe9e007500da85c904",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "O blessed is the womb that bore you!",
+    "reason": "Local bilingual correction: feminine womb (ϩⲏ) and she carried/bore you; the original English has different referents."
+  },
+  {
+    "tla": "C3262",
+    "id": "sahidic.ot/73_Epistle_of_Jeremiah_01.tt#5",
+    "pair_sha256": "3c695d4c304956959e2fa4c7104d13b00080688d79dbb7e38db3e56a64510c10",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "When you see a multitude before them and following them, worshipping them, say in your hearts, You are the Lord; you alone should be worshipped.",
+    "reason": "Restore the opening multitude/worshipping clause present in the Coptic source span."
+  },
+  {
+    "tla": "C240",
+    "id": "abraham/shenoute.abraham_TT/YA547-550.tt#1",
+    "pair_sha256": "d7a30e5b5b87d51ff6967ca2c8c1f8c3145560197b3dc3a42f91f5f5240ef831",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "exclude": true,
+    "reason": "Source span begins after a three-folio lacuna and consists only of and in your community; the clause needed for standalone interpretation is lost."
+  },
+  {
+    "tla": "C7089",
+    "id": "sahidic.ot/19_Psalms_095.tt#1",
+    "pair_sha256": "213bd3d32ce9c655d9562b1cd31c8fc6da4d3883bd1f8e5f66892103720080df",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false,
+    "translation": "A song of David, when the house was being built after the captivity. Sing to the Lord a new song; sing to the Lord, all the earth.",
+    "reason": "Include the Coptic psalm heading in the English; retain it explicitly as part of the source, without trimming the Coptic."
+  },
+  {
+    "id": "pseudo-ephrem/pseudo.ephrem_TT/psephrem.asceticon.01.tt#105",
+    "tla": "C1785",
+    "pair_sha256": "b3cffa5970dd4148d18f22ef8557f231f6ac054d1ee3a6d114c546ced6aa6744",
+    "exclude": true,
+    "reason": "The Christ/truth/copula sequence and the English those-who-love reading require source comparison; postpone the love example rather than assume the native segmentation is decisive.",
+    "review_method": "assistant_bilingual_context_reading",
+    "expert_verified": false
+  }
+]

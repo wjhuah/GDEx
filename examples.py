@@ -3,6 +3,7 @@ import json
 import re
 import sys
 import unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 
 
@@ -83,7 +84,7 @@ class ExampleCatalog:
                 handle.seek(offset)
                 row = json.loads(handle.read(size))
                 probability, rank, accepted, peer, reason = scores[i]
-                row.update(tla=entry['tla'], lemma=entry['lemma'], meaning=entry['gloss'],
+                row.update(tla=entry['tla'], lemma=entry['lemma'], entry_pos=entry['pos'], meaning=entry['gloss'],
                            target_token_ids=target_ids, bound_groups=length,
                            inclusion=probability, ranking=rank, classifier_accepted=probability >= .5, eligible=accepted, accepted=accepted,
                            competing_score=peer, review_reason=reason,
@@ -133,6 +134,46 @@ def get_set(tla, dialect='sahidic', size=3):
     return ExampleCatalog().get_set(tla, dialect, size)
 
 
+def marked_targets(row, entry_pos=None):
+    text = row['sent']
+    positions = []
+    characters = []
+    for index, char in enumerate(text):
+        if not char.isspace():
+            value = unicodedata.normalize('NFKC', char).casefold()
+            characters.extend(value)
+            positions.extend([index] * len(value))
+    compact = ''.join(characters)
+    forms = [''.join(unicodedata.normalize('NFKC', t['form']).casefold().split()) for t in row['tokens']]
+    native = ''.join(forms)
+    mapping = {i: i for i in range(len(native))} if native == compact else {}
+    if not mapping:
+        matcher = SequenceMatcher(None, native, compact, autojunk=False)
+        if matcher.ratio() < .9:
+            return text, False
+        for tag, a, b, start, end in matcher.get_opcodes():
+            if tag == 'equal':
+                mapping.update({i: start + i - a for i in range(a, b)})
+    wanted = set(row['target_token_ids'])
+    spans = []
+    offset = 0
+    pos_match = True
+    for token, form in zip(row['tokens'], forms):
+        if form and token['id'] in wanted:
+            end = offset + len(form)
+            if all(i in mapping for i in range(offset, end)) and mapping[end - 1] - mapping[offset] == len(form) - 1:
+                spans.append((positions[mapping[offset]], positions[mapping[end - 1]] + 1))
+                pos_match &= entry_pos is None or token['pos'] == entry_pos
+        offset += len(form)
+    result = []
+    cursor = 0
+    for start, end in spans:
+        result.extend([text[cursor:start], '【', text[start:end], '】'])
+        cursor = end
+    result.append(text[cursor:])
+    return ''.join(result), len(spans) == len(wanted) and pos_match
+
+
 def print_options(entries, file=None):
     for number, entry in enumerate(entries, 1):
         gender = ','.join(entry['genders']) or 'unspecified'
@@ -140,13 +181,17 @@ def print_options(entries, file=None):
 
 
 def print_examples(entry, dialect, rows, show_scores=False, show_status=False):
-    print(f"{entry['lemma']} ({entry['tla']}) — {entry['gloss']}")
+    print(f"{entry['lemma']} ({entry['tla']}) · {entry['pos']} — {entry['gloss']}")
     print('Dialect: ' + dialect)
     print()
     if not rows:
         print('No examples to display.')
     for number, row in enumerate(rows, 1):
-        print(f"{number}. {row['sent']}")
+        marked, aligned = marked_targets(row, entry['pos'])
+        print(f"{number}. {marked}")
+        if not aligned:
+            native_pos = ', '.join(sorted({t['pos'] for t in row['tokens'] if t['id'] in row['target_token_ids']}))
+            print('Target/POS alignment: review pending; native target POS: ' + native_pos)
         print(row['translation'])
         print('Source: ' + (row.get('title') or row['source']))
         if show_scores:

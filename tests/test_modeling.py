@@ -31,6 +31,28 @@ class ProjectionTests(unittest.TestCase):
         self.assertTrue(set(three) <= set(five))
         self.assertTrue(all(lengths[i] <= 20 for i in three))
 
+    def test_surface_forms_are_rewarded_independently_of_source(self):
+        def row(form):
+            return dict(source='same', urn='same:chapter', target_token_ids=['u1'],
+                        tokens=[dict(id='u1', form=form)])
+        rows = [row('like'), row('like'), row('liked')]
+        chosen = select_set([.8] * 3, np.zeros((3, 2)), [10] * 3,
+                            rows=rows, size=2, gamma=.2)
+        self.assertIn(2, chosen)
+        self.assertEqual(len(chosen), 2)
+        changed = [dict(r, source=str(i), urn=str(i)) for i, r in enumerate(rows)]
+        self.assertEqual(chosen, select_set([.8] * 3, np.zeros((3, 2)), [10] * 3,
+                                           rows=changed, size=2, gamma=.2))
+
+    def test_lexical_weight_and_optional_length_coordinate(self):
+        v = combine_contexts([[1, 0], [1, 0]], [[0, 1], [0, 1]],
+                             lexical_weight=.25, length_feature_beta=3, lengths=[12, 19])
+        self.assertEqual(v.shape, (2, 5))
+        self.assertGreater(v[0, -1], v[1, -1])
+        self.assertAlmostEqual(v[0, 0] ** 2 / v[0, 3] ** 2, .25 / .75)
+        with self.assertRaises(ValueError):
+            combine_contexts([[1]], [[1]], length_feature_beta=1)
+
 
 if __name__ == '__main__':
     unittest.main()

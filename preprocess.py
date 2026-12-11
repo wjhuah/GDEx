@@ -8,6 +8,54 @@ import unicodedata
 
 PROJECT = Path(__file__).resolve().parent / "corpora"
 
+
+@lru_cache(maxsize=1)
+def target_reviews():
+    path = PROJECT / 'target_reviews.json'
+    return json.loads(path.read_text()) if path.exists() else []
+
+
+@lru_cache(maxsize=1)
+def context_reviews():
+    path = PROJECT / 'source_reviews_20261211.json'
+    return {r['id']: r for r in json.loads(path.read_text())} if path.exists() else {}
+
+
+def apply_context_review(candidate):
+    review = context_reviews().get(candidate.get('id'))
+    if not review or review.get('exclude') or pair_digest(candidate) != review['pair_sha256']:
+        return candidate
+    if 'translation' in review:
+        candidate.setdefault('native_translation_before_20261211', candidate['translation'])
+        candidate['translation'] = review['translation']
+    for token in candidate.get('tokens', []):
+        change = review.get('token_changes', {}).get(token['id'])
+        if change:
+            token.setdefault('native_analysis_before_20261211', {k: token.get(k) for k in change})
+            token.update(change)
+            token['annotation_repair'] = 'bilingual_context_review_20261211'
+    candidate['context_review_20261211'] = review
+    return candidate
+
+
+def reviewed_target_issue(candidate, tla, target_ids):
+    if tla == 'C7089' and target_ids and all(t['lemma'] == 'ϫⲓ' for t in candidate['tokens'] if t['id'] in target_ids):
+        return 'canonical_lemma_conflict_take_vs_say'
+    review = context_reviews().get(candidate.get('id'))
+    if review and review.get('exclude') and pair_digest(candidate) == review['pair_sha256']:
+        scope = review['reason']
+        if tla == review['tla'] or any(x in scope for x in ['remainder of the verse', 'Source span begins', 'Town-name list', 'Coptic ends']):
+            return 'source_or_target_review_pending_20261211'
+    for review in target_reviews():
+        if review['tla'] != tla or review['id'] != candidate['id']:
+            continue
+        forms = {t['id']: t['form'] for t in candidate['tokens']}
+        if (set(target_ids) & set(review['target_token_ids'])
+                and pair_digest(candidate) == review['pair_sha256']
+                and all(forms.get(t['id']) == t['form'] for t in review['expected_tokens'])):
+            return review['reason']
+    return None
+
 def norm(value):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(value or ""))).strip()
 
@@ -62,6 +110,7 @@ def repair_translation(candidate):
 
 
 def repair_annotations(candidate):
+    apply_context_review(candidate)
     repair_translation(candidate)
     tokens = candidate.get('tokens', [])
     for i,token in enumerate(tokens[:-1]):
@@ -86,4 +135,7 @@ def repair_annotations(candidate):
 def unit_targets(candidate,entry,indices):
     selected={i for i in indices if not candidate['tokens'][i].get('lexical_unit') or candidate['tokens'][i]['lexical_unit']['tla']==entry.tla}
     selected.update(i for i,t in enumerate(candidate['tokens']) if t.get('lexical_unit',{}).get('tla')==entry.tla)
+    blocked = {'C7089': 'ϫⲓ', 'C7075': 'ϫⲱ'}.get(entry.tla)
+    if blocked:
+        selected = {i for i in selected if candidate['tokens'][i]['lemma'] != blocked}
     return sorted(selected)

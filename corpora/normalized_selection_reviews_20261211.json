@@ -1,0 +1,42 @@
+[
+  {
+    "tla": "C4022",
+    "id": "john-constantinople/john.constantinople_TT/penitence.01.tt#254",
+    "reason": "The highlighted ti is a determiner in ou-ti-mine (of this kind), not the noun gift; TT POS is inconsistent with det and the construction.",
+    "catalog_index": 2,
+    "target_token_ids": [
+      "u4838"
+    ],
+    "expert_verified": false,
+    "training_label_changed": false,
+    "original_probability": 0.9626481712267121,
+    "original_rank": 2.415315844316891
+  },
+  {
+    "tla": "C1785",
+    "id": "sahidic.ot/20_Proverbs_15.tt#12",
+    "reason": "The first mere is the negative aorist auxiliary but is tagged as a verb and included alongside the lexical love token; defer until target alignment and scores are rebuilt.",
+    "catalog_index": 19,
+    "target_token_ids": [
+      "u258",
+      "u261"
+    ],
+    "expert_verified": false,
+    "training_label_changed": false,
+    "original_probability": 0.9331250749340356,
+    "original_rank": 2.4820683746409196
+  },
+  {
+    "tla": "C737",
+    "id": "sahidic.ot/71_Sirach_18.tt#2",
+    "reason": "The Coptic future relative predicate and the supplied English righteous clause require source alignment review before expert ranking.",
+    "catalog_index": 8,
+    "target_token_ids": [
+      "u23"
+    ],
+    "expert_verified": false,
+    "training_label_changed": false,
+    "original_probability": 0.5161120594711602,
+    "original_rank": 2.541228855020577
+  }
+]

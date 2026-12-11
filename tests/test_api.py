@@ -23,7 +23,11 @@ class CatalogTests(unittest.TestCase):
 
     def test_pca_selection_metadata(self):
         group = self.catalog.entry('C998')['dialects']['sahidic']
-        self.assertEqual(group['example_sets']['method'], 'fused_pca_20261204')
+        selection = self.catalog.index['set_selection']['sahidic']
+        self.assertEqual(group['example_sets']['method'], selection['method'])
+        self.assertEqual(selection['parameters']['lexical_dimensions'] + selection['parameters']['dependency_dimensions'], 100)
+        self.assertIn('unit mass', selection['coverage_evaluation']['occurrence_weighting'])
+        self.assertFalse(selection['coverage_evaluation']['expert_labels_used'])
 
     def test_child_gender(self):
         self.assertTrue(self.catalog.get_examples('C49'))
@@ -37,6 +41,14 @@ class CatalogTests(unittest.TestCase):
         target = next(r for r in rows if r['id']=='sahidic.ot/22_Song_of_Solomon_06.tt#7')
         self.assertIn('thread',target['translation'])
         self.assertNotIn('queens',target['translation'])
+
+    def test_reviewed_aorist_is_retained_in_table_and_excluded_from_recommendations(self):
+        bad = 'sahidic.ot/18_Job_12.tt#10'
+        row = next(r for r in self.catalog.get_table('C5675') if r['id'] == bad)
+        self.assertFalse(row['eligible'])
+        self.assertEqual(row['review_reason'], 'reviewed_aorist_segmentation_conflict')
+        self.assertNotIn(bad, {r['id'] for r in self.catalog.get_examples('C5675')})
+        self.assertNotIn(bad, {r['id'] for r in self.catalog.get_set('C5675', size=5)})
 
 
 if __name__ == '__main__':

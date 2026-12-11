@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sahidic.ot/18_Job_12.tt#10",
+    "pair_sha256": "987e360f6aabf5e55f6e4d23dfe6cb22b529e934d548dd10643e2c2dc61f51ea",
+    "tla": "C5675",
+    "target_token_ids": [
+      "u153"
+    ],
+    "expected_tokens": [
+      {
+        "id": "u153",
+        "form": "ϣⲁ"
+      },
+      {
+        "id": "u154",
+        "form": "ⲥⲧⲉⲡ"
+      }
+    ],
+    "reason": "reviewed_aorist_segmentation_conflict",
+    "analysis": "The bound group ϣⲁⲥⲧⲉⲡ contains aorist ϣⲁ, subject ⲥ and the verb ⲧⲉⲡ; the native PREP plus NOUN analysis requires repair. Exclude the preposition example pending a complete token/dependency rebuild.",
+    "expert_verified": false,
+    "sources": [
+      "https://universaldependencies.org/cop/auxiliaries.html",
+      "https://remnqymi.com/crum/331.html"
+    ]
+  }
+]
